@@ -1,0 +1,112 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:01 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:01	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fdenis%2Fdenis&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_102002
+#Name: B/denis
+#Title: The DENIS database (DENIS Consortium, 2005)
+#INFO	ivoid=ivo://cds.vizier/b/denis	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/b/denis	    IVOID of underlying data collection
+#INFO	creator=DENIS consortium	    First author or institution
+#INFO	cites=bibcode:2005yCat.2263....0D	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2005	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/B/denis	    Dataset landing page
+#INFO	publication_date=2026-03-16	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	B_denis_denis:
+#Name: B/denis/denis
+#Title: DENIS output
+#Column	_r	(F6.3)	Distance from center (185.436442-52.343024)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Right ascension (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	Image	(I7)	DENIS image number (1)	[ucd=meta.id;obs]
+#Column	Strip	(I5)	DENIS strip number	[ucd=obs.field]
+#Column	Imag	(F6.3)	?Magnitude in I band from PSF fit	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag	(F5.2)	?Magnitude error in I band from PSF fit	[ucd=stat.error;phot.mag]
+#Column	Jmag	(F6.3)	?Magnitude in J band from PSF fit	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F5.2)	?Magnitude error in J band from PSF fit	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	?Magnitude in K band from PSF fit	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F5.2)	?Magnitude error in K band from PSF fit	[ucd=stat.error;phot.mag]
+#Column	Imag5.5	(F6.3)	?Magnitude in I band from 5.5'' aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag5.5	(F5.2)	?Error in I band mag from 5.5'' aperture	[ucd=stat.error]
+#Column	Jmag5.5	(F6.3)	?Magnitude in J band from 5.5'' aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag5.5	(F5.2)	?Error in J band mag from 5.5'' aperture	[ucd=stat.error]
+#Column	Kmag5.5	(F6.3)	?Magnitude in K band from 5.5'' aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag5.5	(F5.2)	?Error in K band mag from 5.5'' aperture	[ucd=stat.error]
+#Column	Imag4.5	(F6.3)	?Magnitude in I band from 4.5'' aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag4.5	(F5.2)	?Error in I band mag from 4.5'' aperture	[ucd=stat.error]
+#Column	Jmag4.5	(F6.3)	?Magnitude in J band from 4.5'' aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag4.5	(F5.2)	?Error in J band mag from 4.5'' aperture	[ucd=stat.error]
+#Column	Kmag4.5	(F6.3)	?Magnitude in K band from 4.5'' aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag4.5	(F5.2)	?Error in K band mag from 4.5'' aperture	[ucd=stat.error]
+#Column	Imag3.5	(F6.3)	?Magnitude in I band from 3.5'' aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag3.5	(F5.2)	?Error in I band mag from 3.5'' aperture	[ucd=stat.error]
+#Column	Jmag3.5	(F6.3)	?Magnitude in J band from 3.5'' aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag3.5	(F5.2)	?Error in J band mag from 3.5'' aperture	[ucd=stat.error]
+#Column	Kmag3.5	(F6.3)	?Magnitude in K band from 3.5'' aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag3.5	(F5.2)	?Error in K band mag from 3.5'' aperture	[ucd=stat.error]
+#Column	Imag3.5c	(F6.3)	?I band Magnitude in 3.5'' corr. aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag3.5c	(F5.2)	?I band mag error in 3.5'' corr. aperture	[ucd=stat.error]
+#Column	Jmag3.5c	(F6.3)	?J band Magnitude in 3.5'' corr. aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag3.5c	(F5.2)	?J band mag error in 3.5'' corr. aperture	[ucd=stat.error]
+#Column	Kmag3.5c	(F6.3)	?K band Magnitude in 3.5'' corr. aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag3.5c	(F5.2)	?K band mag error in 3.5'' corr. aperture	[ucd=stat.error]
+#Column	Imag2.5c	(F6.3)	?I band Magnitude in 2.5'' corr. aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag2.5c	(F5.2)	?I band mag error in 2.5'' corr. aperture	[ucd=stat.error]
+#Column	Jmag2.5c	(F6.3)	?J band Magnitude in 2.5'' corr. aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag2.5c	(F5.2)	?J band mag error in 2.5'' corr. aperture	[ucd=stat.error]
+#Column	Kmag2.5c	(F6.3)	?K band Magnitude in 2.5'' corr. aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag2.5c	(F5.2)	?K band mag error in 2.5'' corr. aperture	[ucd=stat.error]
+#Column	Imag1.5c	(F6.3)	?I band Magnitude in 1.5'' corr. aperture	[ucd=phot.mag;em.opt.I]
+#Column	e_Imag1.5c	(F5.2)	?I band mag error in 1.5'' corr. aperture	[ucd=stat.error]
+#Column	Jmag1.5c	(F6.3)	?J band Magnitude in 1.5'' corr. aperture	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag1.5c	(F5.2)	?J band mag error in 1.5'' corr. aperture	[ucd=stat.error]
+#Column	Kmag1.5c	(F6.3)	?K band Magnitude in 1.5'' corr. aperture	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag1.5c	(F5.2)	?K band mag error in 1.5'' corr. aperture	[ucd=stat.error]
+#Column	Rmag	(F4.1)	?R magnitude of USNOA2.0 nearest match	[ucd=phot.mag;em.opt.R]
+#Column	Bmag	(F4.1)	?B magnitude of USNOA2.0 nearest match	[ucd=phot.mag;em.opt.B]
+#Column	q_Imag	(I3)	[0,100]?Quality flag for I band	[ucd=meta.code.qual]
+#Column	q_Jmag	(I3)	[0,100]?Quality flag for J band	[ucd=meta.code.qual]
+#Column	q_Kmag	(I3)	[0,100]?Quality flag for K band	[ucd=meta.code.qual]
+#Column	Ipsf	(I2)	[0,100]?Correlation to PSF for I band	[ucd=src.class.starGalaxy]
+#Column	Jpsf	(I2)	[0,100]?Correlation to PSF for J band	[ucd=src.class.starGalaxy]
+#Column	Kpsf	(I2)	[0,100]?Correlation to PSF for K band	[ucd=src.class.starGalaxy]
+#Column	IMpsf	(F5.2)	[0,1]?Mean correlation to PSF in I band	[ucd=stat.correlation]
+#Column	JMpsf	(F5.2)	[0,1]?Mean correlation to PSF in J band	[ucd=stat.correlation]
+#Column	KMpsf	(F5.2)	[0,1]?Mean correlation to PSF in K band	[ucd=stat.correlation]
+#Column	Ix	(F5.1)	?Pixel x position in I band	[ucd=pos.cartesian.x]
+#Column	Iy	(F5.1)	?Pixel y position in I band	[ucd=pos.cartesian.y]
+#Column	Jx	(F5.1)	?Pixel x position in J band	[ucd=pos.cartesian.x]
+#Column	Jy	(F5.1)	?Pixel y position in J band	[ucd=pos.cartesian.y]
+#Column	Kx	(F5.1)	?Pixel x position in K band	[ucd=pos.cartesian.x]
+#Column	Ky	(F5.1)	?Pixel y position in K band	[ucd=pos.cartesian.y]
+#Column	A2RAdeg	(F10.6)	?Right Ascension of USNOA2.0 nearest match	[ucd=pos.eq.ra]
+#Column	A2DEdeg	(F10.6)	?Declination of USNOA2.0 nearest match	[ucd=pos.eq.dec]
+#Column	A2Ep	(F8.3)	?Epoch of USNOA2.0 nearest match	[ucd=time.epoch]
+#Column	Dist	(I4)	?Distance to USNOA2.0 nearest match	[ucd=pos.angDistance]
+#Column	ObsJD	(F14.6)	Julian day for DENIS observation	[ucd=time.epoch]
+#Column	Iflg	(I4)	?Image and source flag in I band (2)	[ucd=meta.code]
+#Column	Jflg	(A4)	?Image and source flag in J band (2)	[ucd=meta.code]
+#Column	Kflg	(A4)	?Image and source flag in K band (2)	[ucd=meta.code]
+#Column	mult	(I1)	?Multiplicity flag (3)	[ucd=meta.code.multip]
+#Column	Opt	(A3)	Display the close Optical sources from USNO and GSC catalogues	[ucd=meta.ref.url]
+#Column	DENIS	(a16)	DENIS name, identifier	[ucd=meta.id;meta.main]
+_r	RAJ2000	DEJ2000	Image	Strip	Imag	e_Imag	Jmag	e_Jmag	Kmag	e_Kmag	Imag5.5	e_Imag5.5	Jmag5.5	e_Jmag5.5	Kmag5.5	e_Kmag5.5	Imag4.5	e_Imag4.5	Jmag4.5	e_Jmag4.5	Kmag4.5	e_Kmag4.5	Imag3.5	e_Imag3.5	Jmag3.5	e_Jmag3.5	Kmag3.5	e_Kmag3.5	Imag3.5c	e_Imag3.5c	Jmag3.5c	e_Jmag3.5c	Kmag3.5c	e_Kmag3.5c	Imag2.5c	e_Imag2.5c	Jmag2.5c	e_Jmag2.5c	Kmag2.5c	e_Kmag2.5c	Imag1.5c	e_Imag1.5c	Jmag1.5c	e_Jmag1.5c	Kmag1.5c	e_Kmag1.5c	Rmag	Bmag	q_Imag	q_Jmag	q_Kmag	Ipsf	Jpsf	Kpsf	IMpsf	JMpsf	KMpsf	Ix	Iy	Jx	Jy	Kx	Ky	A2RAdeg	A2DEdeg	A2Ep	Dist	ObsJD	Iflg	Jflg	Kflg	mult	Opt	DENIS
+arcsec	deg	deg	 	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	 	 	 	 	 	 	pix	pix	pix	pix	pix	pix	deg	deg	yr	mas	d	 	 	 	 	 	
+------	----------	----------	-------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	------	-----	----	----	---	---	---	--	--	--	-----	-----	-----	-----	-----	-----	-----	-----	-----	----------	----------	--------	----	--------------	----	----	----	-	---	----------------
+ 0.316	185.436457	-52.343111	1292918	 7826	10.966	 0.03	10.020	 0.05	 9.164	 0.05	10.976	 0.02	10.045	 0.04	 9.222	 0.04	10.991	 0.02	10.055	 0.04	 9.234	 0.04	11.038	 0.03	10.094	 0.04	 9.284	 0.04	10.943	 0.02	10.005	 0.04	 9.173	 0.04	10.935	 0.03	 9.997	 0.08	 9.163	 0.06	10.941	 0.04	 9.997	 0.09	 9.169	 0.08	11.6	13.7	100	100	100	99	99	99	 0.99	 0.99	 0.99	266.1	425.6	249.1	434.7	250.8	433.3	185.436496	-52.343070	1981.625	 171	2451299.650313	   4	0000	0000	0	Opt	J122144.7-522035
+ 7.750	185.436978	-52.340896	1292918	 7826	      	     	      	     	13.515	 0.20	      	     	      	     	13.982	 0.64	      	     	      	     	13.947	 0.57	      	     	      	     	13.767	 0.36	      	     	      	     	13.656	 0.33	      	     	      	     	13.450	 0.20	      	     	      	     	13.441	 0.20	    	    	   	   	100	  	  	80	     	     	 0.81	     	     	     	     	249.2	425.1	          	          	        	    	2451299.650313	    	    	0000	0	Opt	J122144.8-522027
+

@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "Independent Blind Peer Verification of UCAC2 9255556 (Gaia DR3 6077537779376095104 / TIC 15530449)"
+message: "If you use this code, protocol, or independent peer check, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/ucac2-9255556-peer-check-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  Friendly, pre-registered independent blind peer verification of Varun Mathur's
+  (@varun_mathur, Dec 13, 2026) discovery claim of a quiet ~2.2-2.4 M_sun
+  mass-gap compact object on a ~34-year orbit around UCAC2 9255556
+  (Gaia DR3 6077537779376095104 / TIC 15530449, d = 1401.5 pc). Independently
+  fetching 49/50 public archive queries (Gaia DR2/DR3, UCAC2, UCAC4, 2MASS,
+  APASS, AllWISE, TESS/TIC, 4XMM-DR13, CSC 2.1, eRASS1, 2RXS) confirms a real,
+  strongly accelerating companion across four independent channels: Gaia DR3
+  SecondDegreeTrendSB1 RV acceleration dv_r/dt = -7.680 +/- 1.404 km/s/yr
+  (5.47 sigma), Gaia DR3-DR2 proper-motion shift (6.79 sigma), Gaia DR3
+  RUWE = 1.520 with 44.0 sigma astrometric excess noise, and multi-epoch
+  UCAC2/UCAC4/2MASS proper-motion anomaly (3.57-4.31 sigma). A single 2.3 M_sun
+  A0V main-sequence companion is decisively ruled out in the 11-band SED
+  (Delta chi^2 = +41.1, >6 sigma), and the system is X-ray quiet. However,
+  two open degeneracies remain in public catalogs under our pre-registered
+  rubric (verdict: DEGENERATE WITH MS BINARY OR PERIOD): (1) Newton's law
+  requires instantaneous separation r <= 7.49 AU for M_2 = 2.3 M_sun to match
+  |dv_r/dt| = 7.68 km/s/yr, demanding either high eccentricity (e >= 0.53-0.59)
+  near periastron of a 34-yr orbit or a shorter period (P ~ 5-12 yr); and
+  (2) a close 1.15 + 1.15 M_sun inner MS+MS binary hides inside the ~45-52 L_sun
+  K-giant 11-band SED within Delta chi^2 = +1.7 while retaining 83% of the
+  dark-companion photocenter wobble. Audited to VERDICT: ACCEPT in Round 2 by
+  an independent blind CLEAN_ROOM referee with bit-identical clean-room
+  reproduction and 10/10 automated pytest checks. Directed by Ricardo Pinho;
+  pipeline implementation, statistical analysis, and independent blind
+  CLEAN_ROOM refereeing were performed with AI assistance. Not externally
+  peer-reviewed.
+keywords:
+  - astrometry
+  - Gaia DR3
+  - compact objects
+  - mass-gap black holes
+  - neutron stars
+  - binary stars
+  - proper motion anomaly
+  - peer verification
+  - open science

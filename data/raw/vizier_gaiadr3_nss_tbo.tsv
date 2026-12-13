@@ -1,0 +1,148 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:11 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:11	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F357%2Ftbooc&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1357
+#Name: I/357
+#Title: Gaia DR3 Part 3. Non-single stars (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/357	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/357	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1357....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/357	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1357	    Dataset identifier that can be used for citation
+#INFO	publication_date=2025-03-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_357_tbooc:
+#Name: I/357/tbooc
+#Title: Non-single-star orbital models for sources compatible with Orbital model for an astrometric binary with Campbell orbital elements (nss_two_body_orbit) (17-10-2022 version)
+#Column	_r	(F6.3)	Distance from center (185.43644180000-52.34302370000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Source	(I19)	Source Identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	SolID	(I19)	Solution Identifier (solution_id)	[ucd=meta.version]
+#Column	NSSmodel	(A7)	[Orbital] NSS model adopted (nss_solution_type)	[ucd=meta.record]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F13.10)	Standard error of right ascension (ra_error)	[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F13.10)	Standard error of declination (dec_error)	[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F20.17)	Parallax (parallax)	[ucd=pos.parallax]
+#Column	e_Plx	(F13.10)	Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	pmRA	(D22.15)	Proper motion in right ascension direction (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F13.10)	Standard error of proper motion in right ascension direction (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(D22.15)	Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F13.10)	Standard error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	ATI	(D22.15)	Thiele-Innes element A (a_thiele_innes)	[ucd=phys.angSize]
+#Column	e_ATI	(F14.10)	Standard error of Thiele-Innes element A (a_thiele_innes_error)	[ucd=stat.error;phys.angSize]
+#Column	BTI	(D22.15)	Thiele-Innes element B (b_thiele_innes)	[ucd=phys.angSize]
+#Column	e_BTI	(F14.10)	Standard error of Thiele-Innes element B (b_thiele_innes_error)	[ucd=stat.error;phys.angSize]
+#Column	FTI	(D22.15)	Thiele-Innes element F (f_thiele_innes)	[ucd=phys.angSize]
+#Column	e_FTI	(D12.5)	Standard error of Thiele-Innes element F (f_thiele_innes_error)	[ucd=stat.error;phys.angSize]
+#Column	GTI	(D22.15)	Thiele-Innes element G (g_thiele_innes)	[ucd=phys.angSize]
+#Column	e_GTI	(F14.10)	? Standard error of Thiele-Innes element G (g_thiele_innes_error)	[ucd=stat.error;phys.angSize]
+#Column	Per	(F20.15)	Orbital Period (period)	[ucd=time.period]
+#Column	e_Per	(F15.10)	Standard error of Orbital Period (period_error)	[ucd=stat.error;time.period]
+#Column	Tperi	(F24.19)	Periastron epoch relative to 2016.0 (t_periastron)	[ucd=time.epoch]
+#Column	e_Tperi	(F14.8)	Standard error of Periastron epoch (t_periastron_error)	[ucd=stat.error;time.epoch]
+#Column	ecc	(D22.15)	eccentricity (eccentricity)	[ucd=src.orbital.eccentricity]
+#Column	e_ecc	(F13.10)	? Standard error of eccentricity (eccentricity_error)	[ucd=stat.error;src.orbital.eccentricity]
+#Column	NAL	(I4)	Total astrometric CCD observations in AL considered (astrometric_n_obs_al)	[ucd=meta.number]
+#Column	NgAL	(I4)	Total astrometric CCD observations in AL actually used (astrometric_n_good_obs_al)	[ucd=meta.number]
+#Column	bitIndex	(I4)	boolean mask for the fields above in the corrVec matrix (8179 or 8191) (bit_index) (1)	[ucd=meta.code.status]
+#Column	corvec0	(D14.7)	Parameter 0 of vector of the upper triangle of the correlation matrix (corr_vec[0])	[ucd=stat.correlation]
+#Column	corvec1	(D14.7)	Parameter 1 of vector of the upper triangle of the correlation matrix (corr_vec[1])	[ucd=stat.correlation]
+#Column	corvec2	(D14.7)	Parameter 2 of vector of the upper triangle of the correlation matrix (corr_vec[2])	[ucd=stat.correlation]
+#Column	corvec3	(D14.7)	Parameter 3 of vector of the upper triangle of the correlation matrix (corr_vec[3])	[ucd=stat.correlation]
+#Column	corvec4	(D14.7)	Parameter 4 of vector of the upper triangle of the correlation matrix (corr_vec[4])	[ucd=stat.correlation]
+#Column	corvec5	(D14.7)	Parameter 5 of vector of the upper triangle of the correlation matrix (corr_vec[5])	[ucd=stat.correlation]
+#Column	corvec6	(D14.7)	Parameter 6 of vector of the upper triangle of the correlation matrix (corr_vec[6])	[ucd=stat.correlation]
+#Column	corvec7	(D14.7)	Parameter 7 of vector of the upper triangle of the correlation matrix (corr_vec[7])	[ucd=stat.correlation]
+#Column	corvec8	(D14.7)	Parameter 8 of vector of the upper triangle of the correlation matrix (corr_vec[8])	[ucd=stat.correlation]
+#Column	corvec9	(D14.7)	Parameter 9 of vector of the upper triangle of the correlation matrix (corr_vec[9])	[ucd=stat.correlation]
+#Column	corvec10	(D14.7)	Parameter 10 of vector of the upper triangle of the correlation matrix (corr_vec[10])	[ucd=stat.correlation]
+#Column	corvec11	(D14.7)	Parameter 11 of vector of the upper triangle of the correlation matrix (corr_vec[11])	[ucd=stat.correlation]
+#Column	corvec12	(D14.7)	Parameter 12 of vector of the upper triangle of the correlation matrix (corr_vec[12])	[ucd=stat.correlation]
+#Column	corvec13	(D14.7)	Parameter 13 of vector of the upper triangle of the correlation matrix (corr_vec[13])	[ucd=stat.correlation]
+#Column	corvec14	(D14.7)	Parameter 14 of vector of the upper triangle of the correlation matrix (corr_vec[14])	[ucd=stat.correlation]
+#Column	corvec15	(D14.7)	Parameter 15 of vector of the upper triangle of the correlation matrix (corr_vec[15])	[ucd=stat.correlation]
+#Column	corvec16	(D14.7)	Parameter 16 of vector of the upper triangle of the correlation matrix (corr_vec[16])	[ucd=stat.correlation]
+#Column	corvec17	(D13.6)	Parameter 17 of vector of the upper triangle of the correlation matrix (corr_vec[17])	[ucd=stat.correlation]
+#Column	corvec18	(D14.7)	Parameter 18 of vector of the upper triangle of the correlation matrix (corr_vec[18])	[ucd=stat.correlation]
+#Column	corvec19	(D14.7)	Parameter 19 of vector of the upper triangle of the correlation matrix (corr_vec[19])	[ucd=stat.correlation]
+#Column	corvec20	(D13.6)	Parameter 20 of vector of the upper triangle of the correlation matrix (corr_vec[20])	[ucd=stat.correlation]
+#Column	corvec21	(D13.6)	Parameter 21 of vector of the upper triangle of the correlation matrix (corr_vec[21])	[ucd=stat.correlation]
+#Column	corvec22	(D14.7)	Parameter 22 of vector of the upper triangle of the correlation matrix (corr_vec[22])	[ucd=stat.correlation]
+#Column	corvec23	(D14.7)	Parameter 23 of vector of the upper triangle of the correlation matrix (corr_vec[23])	[ucd=stat.correlation]
+#Column	corvec24	(D14.7)	Parameter 24 of vector of the upper triangle of the correlation matrix (corr_vec[24])	[ucd=stat.correlation]
+#Column	corvec25	(D14.7)	Parameter 25 of vector of the upper triangle of the correlation matrix (corr_vec[25])	[ucd=stat.correlation]
+#Column	corvec26	(D14.7)	Parameter 26 of vector of the upper triangle of the correlation matrix (corr_vec[26])	[ucd=stat.correlation]
+#Column	corvec27	(D13.6)	Parameter 27 of vector of the upper triangle of the correlation matrix (corr_vec[27])	[ucd=stat.correlation]
+#Column	corvec28	(D14.7)	? Parameter 28 of vector of the upper triangle of the correlation matrix (corr_vec[28])	[ucd=stat.correlation]
+#Column	corvec29	(D13.6)	? Parameter 29 of vector of the upper triangle of the correlation matrix (corr_vec[29])	[ucd=stat.correlation]
+#Column	corvec30	(D14.7)	? Parameter 30 of vector of the upper triangle of the correlation matrix (corr_vec[30])	[ucd=stat.correlation]
+#Column	corvec31	(D14.7)	? Parameter 31 of vector of the upper triangle of the correlation matrix (corr_vec[31])	[ucd=stat.correlation]
+#Column	corvec32	(D14.7)	? Parameter 32 of vector of the upper triangle of the correlation matrix (corr_vec[32])	[ucd=stat.correlation]
+#Column	corvec33	(D13.6)	? Parameter 33 of vector of the upper triangle of the correlation matrix (corr_vec[33])	[ucd=stat.correlation]
+#Column	corvec34	(D13.6)	? Parameter 34 of vector of the upper triangle of the correlation matrix (corr_vec[34])	[ucd=stat.correlation]
+#Column	corvec35	(D13.6)	? Parameter 35 of vector of the upper triangle of the correlation matrix (corr_vec[35])	[ucd=stat.correlation]
+#Column	corvec36	(D13.6)	? Parameter 36 of vector of the upper triangle of the correlation matrix (corr_vec[36])	[ucd=stat.correlation]
+#Column	corvec37	(D13.6)	? Parameter 37 of vector of the upper triangle of the correlation matrix (corr_vec[37])	[ucd=stat.correlation]
+#Column	corvec38	(D14.7)	? Parameter 38 of vector of the upper triangle of the correlation matrix (corr_vec[38])	[ucd=stat.correlation]
+#Column	corvec39	(D14.7)	? Parameter 39 of vector of the upper triangle of the correlation matrix (corr_vec[39])	[ucd=stat.correlation]
+#Column	corvec40	(D13.6)	? Parameter 40 of vector of the upper triangle of the correlation matrix (corr_vec[40])	[ucd=stat.correlation]
+#Column	corvec41	(D14.7)	? Parameter 41 of vector of the upper triangle of the correlation matrix (corr_vec[41])	[ucd=stat.correlation]
+#Column	corvec42	(D14.7)	? Parameter 42 of vector of the upper triangle of the correlation matrix (corr_vec[42])	[ucd=stat.correlation]
+#Column	corvec43	(D14.7)	? Parameter 43 of vector of the upper triangle of the correlation matrix (corr_vec[43])	[ucd=stat.correlation]
+#Column	corvec44	(D14.7)	? Parameter 44 of vector of the upper triangle of the correlation matrix (corr_vec[44])	[ucd=stat.correlation]
+#Column	corvec45	(D14.7)	Parameter 45 of vector of the upper triangle of the correlation matrix (corr_vec[45])	[ucd=stat.correlation]
+#Column	corvec46	(D14.7)	Parameter 46 of vector of the upper triangle of the correlation matrix (corr_vec[46])	[ucd=stat.correlation]
+#Column	corvec47	(D14.7)	Parameter 47 of vector of the upper triangle of the correlation matrix (corr_vec[47])	[ucd=stat.correlation]
+#Column	corvec48	(D14.7)	Parameter 48 of vector of the upper triangle of the correlation matrix (corr_vec[48])	[ucd=stat.correlation]
+#Column	corvec49	(D14.7)	Parameter 49 of vector of the upper triangle of the correlation matrix (corr_vec[49])	[ucd=stat.correlation]
+#Column	corvec50	(D13.6)	Parameter 50 of vector of the upper triangle of the correlation matrix (corr_vec[50])	[ucd=stat.correlation]
+#Column	corvec51	(D14.7)	Parameter 51 of vector of the upper triangle of the correlation matrix (corr_vec[51])	[ucd=stat.correlation]
+#Column	corvec52	(D14.7)	Parameter 52 of vector of the upper triangle of the correlation matrix (corr_vec[52])	[ucd=stat.correlation]
+#Column	corvec53	(D14.7)	? Parameter 53 of vector of the upper triangle of the correlation matrix (corr_vec[53])	[ucd=stat.correlation]
+#Column	corvec54	(D14.7)	? Parameter 54 of vector of the upper triangle of the correlation matrix (corr_vec[54])	[ucd=stat.correlation]
+#Column	corvec55	(D14.7)	Parameter 55 of vector of the upper triangle of the correlation matrix (corr_vec[55])	[ucd=stat.correlation]
+#Column	corvec56	(D13.6)	Parameter 56 of vector of the upper triangle of the correlation matrix (corr_vec[56])	[ucd=stat.correlation]
+#Column	corvec57	(D14.7)	Parameter 57 of vector of the upper triangle of the correlation matrix (corr_vec[57])	[ucd=stat.correlation]
+#Column	corvec58	(D14.7)	Parameter 58 of vector of the upper triangle of the correlation matrix (corr_vec[58])	[ucd=stat.correlation]
+#Column	corvec59	(D14.7)	Parameter 59 of vector of the upper triangle of the correlation matrix (corr_vec[59])	[ucd=stat.correlation]
+#Column	corvec60	(D13.6)	Parameter 60 of vector of the upper triangle of the correlation matrix (corr_vec[60])	[ucd=stat.correlation]
+#Column	corvec61	(D13.6)	Parameter 61 of vector of the upper triangle of the correlation matrix (corr_vec[61])	[ucd=stat.correlation]
+#Column	corvec62	(D14.7)	Parameter 62 of vector of the upper triangle of the correlation matrix (corr_vec[62])	[ucd=stat.correlation]
+#Column	corvec63	(D14.7)	? Parameter 63 of vector of the upper triangle of the correlation matrix (corr_vec[63])	[ucd=stat.correlation]
+#Column	corvec64	(D13.6)	? Parameter 64 of vector of the upper triangle of the correlation matrix (corr_vec[64])	[ucd=stat.correlation]
+#Column	corvec65	(D14.7)	Parameter 65 of vector of the upper triangle of the correlation matrix (corr_vec[65])	[ucd=stat.correlation]
+#Column	ObjFunc	(F11.6)	value of the objective function at the solution (obj_func)	[ucd=stat.fit.param]
+#Column	goodness	(D13.6)	goodness of fit in the Hipparcos sense (goodness_of_fit)	[ucd=stat.fit.goodness]
+#Column	eff	(F11.8)	Efficiency of the solution (efficiency)	[ucd=stat.fit.param]
+#Column	Signi	(F11.7)	The significance of the solution (i.e. how worth keeping a model is) (significance)	[ucd=stat.fit.param]
+#Column	Flags	(I3)	Quality flag for the achieved NSS solution (flags) (G2)	[ucd=meta.code.error]
+#Column	amaj	(F20.17)	? Semi-major axis of the photocentric orbit (added by CDS) (semi_maj_axis) (2)	[ucd=phys.angSize.smajAxis;src.orbital]
+#Column	e_amaj	(D15.8)	? Semi-major axis of the photocentric orbit error (added by CDS) (e_semi_maj_axis) (2)	[ucd=stat.error]
+#Column	incl	(F20.16)	? Inclination between the orbital plane and the plane of the sky (added by CDS) (inclination) (3)	[ucd=src.orbital.inclination]
+#Column	e_incl	(D15.8)	? Inclination between the orbital plane and the plane of the sky error (added by CDS) (e_inclination) (3)	[ucd=stat.error]
+#Column	omega	(D23.16)	? Periastron longitude (added by CDS) (periastron_longitude) (4)	[ucd=src.orbital.periastron]
+#Column	e_omega	(D15.8)	? Periastron longitude error (added by CDS) (e_periastron_longitude) (4)	[ucd=stat.error]
+#Column	PAref	(D23.16)	? Position angle of the reference node (added by CDS) (PA_ref_node) (5)	[ucd=meta.ref;src.orbital.node]
+#Column	e_PAref	(D15.8)	? Position angle of the reference node (added by CDS) error (e_PA_ref_node) (5)	[ucd=stat.error]
+#Column	G	(D19.12)	? Circular or pseudo-circular orbit (added by CDS) (G) (2)	[ucd=src.orbital]
+#Column	e_G	(D15.8)	? Circular or pseudo-circular orbit error (added by CDS) (e_G) (2)	[ucd=stat.error]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]

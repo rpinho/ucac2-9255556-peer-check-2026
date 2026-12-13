@@ -1,0 +1,114 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:07 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:07	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=185.43644180+-52.34302370&-c.rs=30&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=30.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_2366
+#Name: II/366
+#Title: ASAS-SN catalog of variable stars (Jayasinghe+, 2018-2020)
+#INFO	ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/366	    IVOID of underlying data collection
+#INFO	creator=Jayasinghe T.	    First author or institution
+#INFO	cites=bibcode:2018MNRAS.477.3145J	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/366	    Dataset landing page
+#INFO	publication_date=2024-09-11	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_366_catv2021:
+#Name: II/366/catv2021
+#Title: ASAS-SN catalog of variable stars (from the ASAS-SN Variable Stars Database (AVSD); http://asas-sn.osu.edu/variables on 10-Sep-2024) (08-Oct-2021 version)
+#Column	_r	(F5.2)	Distance from center (185.43644-52.34302)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	ID	(a19)	Internal identifier (source_id)	[ucd=meta.id]
+#Column	ASASSN-V	(A19)	ASAS-SN identifier (JHHMMSS.ss+DDMMSS.s) (asassn_name)	[ucd=meta.id;meta.main]
+#Column	OName	(a30)	Other name (other_names)	[ucd=meta.id]
+#Column	RAJ2000	(F9.5)	Right ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	GLON	(F9.5)	[0.00017/360] Galactic longitude (l)	[ucd=pos.galactic.lon]
+#Column	GLAT	(E11.4)	[-89.86/89.9] Galactic latitude (b)	[ucd=pos.galactic.lat]
+#Column	Vmag	(F5.2)	[1.64/18.89] Mean Johnson V-band magnitude (mean_vmag)	[ucd=phot.mag;em.opt.V]
+#Column	Amp	(F5.2)	[0/11.31] Amplitude (amplitude)	[ucd=phot.mag]
+#Column	Per	(E11.4)	[0.03/1923]? Period (period)	[ucd=time.period]
+#Column	Type	(a8)	Variability type (variable_type) (1)	[ucd=meta.note]
+#Column	Prob	(F6.3)	[0.19/1]? Classification probability (class_probability)	[ucd=meta.code.class;stat.probability]
+#Column	LKSL	(F5.2)	[0/1.53] LKSL statistic (lksl_statistic)	[ucd=stat.fit.param]
+#Column	RFR	(F5.2)	[0/1] Random forest (RF) regression value (see Section 5 in Pap. II: 2019MNRAS.486.1907J) (rfr_score)	[ucd=stat.fit.param]
+#Column	HJD	(F13.5)	Heliocentric Julian Date (epoch_hjd)	[ucd=time.epoch]
+#Column	GaiaDR2	(I19)	? Gaia DR2 identifier; some IDs are still problematic (gdr2_id)	[ucd=meta.id.cross]
+#Column	Gmag	(F8.5)	[1.7/22.6]? Gaia G-band mean magnitude (phot_g_mean_mag)	[ucd=phot.mag;em.opt]
+#Column	e_Gmag	(F8.5)	[0/3]? Error on Gmag (e_phot_g_mean_mag)	[ucd=stat.error;phot.mag]
+#Column	BPmag	(F8.5)	[2.3/24.7]? Gaia BP-band mean magnitude (phot_bp_mean_mag)	[ucd=phot.mag;em.opt.B]
+#Column	e_BPmag	(F8.5)	[0.0001/8]? Error on BPmag (e_phot_bp_mean_mag)	[ucd=stat.error;phot.mag]
+#Column	RPmag	(F8.5)	[1.74/22.4]? Gaia RP-band mean magnitude (phot_rp_mean_mag)	[ucd=phot.mag;em.opt.R]
+#Column	e_RPmag	(F8.5)	[0.0002/4.3]? Error on RPmag (e_phot_rp_mean_mag)	[ucd=stat.error;phot.mag]
+#Column	BP-RP	(D12.5)	[-3.2/9]? BP-RP color index (bp_rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	Plx	(F8.4)	[-84.9/317]? Gaia DR2 parallax (parallax)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	[0.007/4.4]? Parallax uncertainty (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	PlxErr	(F10.4)	[-199.9/12907]? Parallax over error (parallax_over_error)	[ucd=stat.error]
+#Column	pmRA	(F9.3)	[-3259/4003]? Gaia proper motion in right ascension direction (pmRA*cosDE) (pmra)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	[0.005/5]? Error on pmRA (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/1793]? Gaia proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.007/4.5]? Error on pmDE (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Vt	(F12.5)	[0.003/418426]? Microturbulent velocity (vt)	[ucd=phys.veloc]
+#Column	Dist	(F11.5)	[1.3/62100]? Distance (dist)	[ucd=pos.distance;pos.heliocentric]
+#Column	WISEA	(A19)	AllWISE identifier (JHHMMSS.ss+DDMMSS.s) (allwise_id)	[ucd=meta.id.cross]
+#Column	Jmag	(F6.3)	[-2.99/18.52]? 2MASS J-band magnitude (j_mag)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	[0.016/9.998]? Error on the J-band magnitude (e_j_mag)	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	[-4.1/18.1]? 2MASS H-band magnitude (h_mag)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	[0.014/9.998]? Error on the H-band magnitude (e_h_mag)	[ucd=stat.error;phot.mag]
+#Column	Ksmag	(F6.3)	[-4.4/17.5]? 2MASS Ks-band magnitude (k_mag)	[ucd=phot.mag;em.IR.K]
+#Column	e_Ksmag	(F6.3)	[0.011/9.998]? Error on the Ks-band magnitude (e_k_mag)	[ucd=stat.error;phot.mag]
+#Column	W1mag	(F6.3)	[-2.4/19.5]? WISE W1 (3.4um) band magnitude (w1_mag)	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	[0.005/0.55]? Error on the W1mag (e_w1_mag)	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	[-2.83/18.5]? WISE W2 (4.6um) band magnitude (w2_mag)	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	[0.002/0.55]? Error on W2mag (e_w2_mag)	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	[-7.7/14]? WISE W3 (12um) band magnitude (w3_mag)	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	[0.002/0.55]? Error on W3mag (e_w3_mag)	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	[-6.1/14.3]? WISE W4 (22um) band magnitude (w4_mag)	[ucd=phot.flux.density;em.IR.15-30um]
+#Column	e_W4mag	(F6.3)	[0.001/0.55]? Error on W4mag (e_w4_mag)	[ucd=stat.error;phot.mag]
+#Column	J-K	(F6.3)	[-9.6/9.7]? J-K color index (j_k)	[ucd=phot.color;em.IR.J;em.IR.K]
+#Column	W1-W2	(F6.3)	[-6.9/8]? W1-W2 color index (w1_w2)	[ucd=phot.color;em.IR;em.IR]
+#Column	W3-W4	(F6.3)	[-5.2/9.7]? W3-W4 color index (w3_w4)	[ucd=phot.color;em.IR;em.IR]
+#Column	APASS	(I8)	[542/61176398]? APASS identifier (apass_dr9_id)	[ucd=meta.id.cross]
+#Column	VmagA	(F6.3)	[5.67/19.1]? APASS Johnson V-band magnitude (apass_vmag)	[ucd=phot.mag;em.opt.V]
+#Column	e_VmagA	(F6.3)	[0/4.9]? Error on VmagA (e_apass_vmag)	[ucd=stat.error;phot.mag]
+#Column	BmagA	(F6.3)	[5.4/23]? APASS Johnson B-band magnitude (apass_bmag)	[ucd=phot.mag;em.opt.B]
+#Column	e_BmagA	(F6.3)	[0/9.964]? Error on BmagA (e_apass_bmag)	[ucd=stat.error;phot.mag]
+#Column	gpmag	(F6.3)	[6.2/19.4]? APASS g'-band AB magnitude, Sloan filter (apass_gpmag)	[ucd=phot.mag;em.opt.B]
+#Column	e_gpmag	(F6.3)	[0/4.8]? Error on the g'-band magnitude (e_apass_gpmag)	[ucd=stat.error;phot.mag]
+#Column	rpmag	(F6.3)	[5.4/18.4]? APASS r'-band AB magnitude, Sloan filter (apass_rpmag)	[ucd=phot.mag;em.opt.R]
+#Column	e_rpmag	(F6.3)	[0/5.4]? Error on the r'-band magnitude (e_apass_rpmag)	[ucd=stat.error;phot.mag]
+#Column	ipmag	(F6.3)	[4.2/19]? APASS i'-band AB magnitude, Sloan filter (apass_ipmag)	[ucd=phot.mag;em.opt.I]
+#Column	e_ipmag	(F6.3)	[0/7.1]? Error on the i'-band magnitude (e_apass_ipmag)	[ucd=stat.error;phot.mag]
+#Column	B-V	(F6.3)	[-3.4/9.81]? B-V color index (b_v)	[ucd=phot.color;em.opt.B;em.opt.V]
+#Column	E(B-V)	(F7.3)	[0.003/143.6] Reddening E(B-V) (e_b_v)	[ucd=phot.color.excess]
+#Column	Xpos	(D12.5)	[-1/1]? (vector_x)	[ucd=pos.cartesian.x]
+#Column	Ypos	(D12.5)	[-1/1]? (vector_y)	[ucd=pos.cartesian.y]
+#Column	Zpos	(D12.5)	[-1/1]? (vector_z)	[ucd=meta.note]
+#Column	Ref	(A3)	Reference (reference) (2)	[ucd=meta.ref;pos.frame]
+#Column	Perd	(A5)	Periodic ("false" or "true") (periodic)	[ucd=meta.code]
+#Column	Class?	(A5)	Classified ("false" or "true") (classified)	[ucd=meta.code]
+#Column	Disc	(A5)	ASAS-SN discovery ("false" or "true") (asassn_discovery)	[ucd=meta.code]
+#Column	GaiaDR3	(I19)	? Gaia EDR3 source ID (edr3_source_id)	[ucd=meta.id.cross]
+#Column	GALEX	(A16)	GALEX identifier (JHHMMSS.s+DDMMSS) (galex_id)	[ucd=meta.id.cross]
+#Column	FUVmag	(F7.4)	[10.63/23.41]? GALEX FUV magnitude (FUVmag)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUVmag	(F7.4)	[0.002/0.6]? FUVmag uncertainty (e_FUVmag)	[ucd=stat.error;phot.mag]
+#Column	NUVmag	(F7.4)	[10.76/23.76]? GALEX NUV magnitude (NUVmag)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUVmag	(F7.4)	[0.001/0.5]? NUVmag uncertainty (e_NUVmag)	[ucd=stat.error;phot.mag]
+#Column	TIC	(I11)	? TIC identifier (tic_id)	[ucd=meta.id.cross]
+#Column	pm	(F8.3)	[0.006/7062]? Gaia EDR3 total proper motion (pm)	[ucd=pos.pm]
+#Column	RUWE	(F6.3)	[0.39/84]? Gaia EDR3 Renormalised unit weight error (ruwe)	[ucd=stat.error]
+#Column	URL	(A3)	Display the ASASSN online data (https://asas-sn.osu.edu/variables) for this object	[ucd=meta.ref.url]
+#Column	2M	(A2)	Display the 2MASS data (Cutri+ 2003, II/246) within 2"	[ucd=meta.ref.url]

@@ -1,0 +1,82 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:12 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:12	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F357%2Facc7&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1357
+#Name: I/357
+#Title: Gaia DR3 Part 3. Non-single stars (Gaia Collaboration, 2022)
+#INFO	ivoid=ivo://cds.vizier/i/357	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/357	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2022yCat.1357....0G	    Bibcode of the dataset
+#INFO	journal=yCat	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/357	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1357	    Dataset identifier that can be used for citation
+#INFO	publication_date=2025-03-25	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_357_acc7:
+#Name: I/357/acc7
+#Title: Non-single-star astrometric models for sources having a non-linear proper motion which is compatible with an acceleration solution, Acceleration model with 7 parameters (nss_acceleration_astro 7)
+#Column	_r	(F6.3)	Distance from center (185.43644180000-52.34302370000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	SolID	(I19)	Solution Identifier (solution_id)	[ucd=meta.version]
+#Column	Source	(I19)	Source Identifier (source_id)	[ucd=meta.id;meta.main]
+#Column	NSSmodel	(A13)	[Acceleration7] NSS model adopted (nss_solution_type)	[ucd=meta.record]
+#Column	RA_ICRS	(F15.11)	Right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F13.10)	Standard error of right ascension (ra_error)	[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)	Declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F13.10)	Standard error of declination (dec_error)	[ucd=stat.error;pos.eq.dec]
+#Column	Plx	(F20.17)	Parallax (parallax)	[ucd=pos.parallax.trig;stat.mean]
+#Column	e_Plx	(F13.10)	Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax.trig]
+#Column	pmRA	(D22.15)	Proper motion in right ascension direction (pmra)	[ucd=pos.pm;pos.eq.ra;stat.mean]
+#Column	e_pmRA	(F13.10)	Standard error of proper motion in right ascension direction (pmra_error)	[ucd=pos.pm;pos.eq.ra;stat.mean]
+#Column	pmDE	(D22.15)	Proper motion in declination direction (pmdec)	[ucd=pos.pm;pos.eq.dec;stat.mean]
+#Column	e_pmDE	(F13.10)	Standard error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	dpmRA	(D22.15)	Acceleration in RA (accel_ra)	[ucd=phys.acceleration]
+#Column	e_dpmRA	(F12.9)	Standard error of Acceleration in RA (accel_ra_error)	[ucd=stat.error;phys.acceleration]
+#Column	dpmDE	(D22.15)	Acceleration in DEC (accel_dec)	[ucd=phys.acceleration]
+#Column	e_dpmDE	(F12.9)	Standard error of Acceleration in DE (accel_dec_error)	[ucd=stat.error;phys.acceleration]
+#Column	NAL	(I4)	Total astrometric CCD observations in AL considered (astrometric_n_obs_al)	[ucd=meta.number]
+#Column	NgAL	(I4)	Total astrometric CCD observations in AL actually used (astrometric_n_good_obs_al)	[ucd=meta.number]
+#Column	bitIndex	(I3)	[255] Boolean mask for the fields above in the corrVec matrix (bit_index) (1)	[ucd=meta.code.status]
+#Column	corvec0	(D14.7)	Parameter 0 of vector of the upper triangle of the correlation matrix (corr_vec[0])	[ucd=stat.correlation]
+#Column	corvec1	(D14.7)	Parameter 1 of vector of the upper triangle of the correlation matrix (corr_vec[1])	[ucd=stat.correlation]
+#Column	corvec2	(D14.7)	Parameter 2 of vector of the upper triangle of the correlation matrix (corr_vec[2])	[ucd=stat.correlation]
+#Column	corvec3	(D14.7)	Parameter 3 of vector of the upper triangle of the correlation matrix (corr_vec[3])	[ucd=stat.correlation]
+#Column	corvec4	(D14.7)	Parameter 4 of vector of the upper triangle of the correlation matrix (corr_vec[4])	[ucd=stat.correlation]
+#Column	corvec5	(D14.7)	Parameter 5 of vector of the upper triangle of the correlation matrix (corr_vec[5])	[ucd=stat.correlation]
+#Column	corvec6	(D14.7)	Parameter 6 of vector of the upper triangle of the correlation matrix (corr_vec[6])	[ucd=stat.correlation]
+#Column	corvec7	(D14.7)	Parameter 7 of vector of the upper triangle of the correlation matrix (corr_vec[7])	[ucd=stat.correlation]
+#Column	corvec8	(D14.7)	Parameter 8 of vector of the upper triangle of the correlation matrix (corr_vec[8])	[ucd=stat.correlation]
+#Column	corvec9	(D14.7)	Parameter 9 of vector of the upper triangle of the correlation matrix (corr_vec[9])	[ucd=stat.correlation]
+#Column	corvec10	(D13.6)	Parameter 10 of vector of the upper triangle of the correlation matrix (corr_vec[10])	[ucd=stat.correlation]
+#Column	corvec11	(D14.7)	Parameter 11 of vector of the upper triangle of the correlation matrix (corr_vec[11])	[ucd=stat.correlation]
+#Column	corvec12	(D14.7)	Parameter 12 of vector of the upper triangle of the correlation matrix (corr_vec[12])	[ucd=stat.correlation]
+#Column	corvec13	(D14.7)	Parameter 13 of vector of the upper triangle of the correlation matrix (corr_vec[13])	[ucd=stat.correlation]
+#Column	corvec14	(D14.7)	Parameter 14 of vector of the upper triangle of the correlation matrix (corr_vec[14])	[ucd=stat.correlation]
+#Column	corvec15	(D14.7)	Parameter 15 of vector of the upper triangle of the correlation matrix (corr_vec[15])	[ucd=stat.correlation]
+#Column	corvec16	(D14.7)	Parameter 16 of vector of the upper triangle of the correlation matrix (corr_vec[16])	[ucd=stat.correlation]
+#Column	corvec17	(D14.7)	Parameter 17 of vector of the upper triangle of the correlation matrix (corr_vec[17])	[ucd=stat.correlation]
+#Column	corvec18	(D14.7)	Parameter 18 of vector of the upper triangle of the correlation matrix (corr_vec[18])	[ucd=stat.correlation]
+#Column	corvec19	(D14.7)	Parameter 19 of vector of the upper triangle of the correlation matrix (corr_vec[19])	[ucd=stat.correlation]
+#Column	corvec20	(D14.7)	Parameter 20 of vector of the upper triangle of the correlation matrix (corr_vec[20])	[ucd=stat.correlation]
+#Column	ObjFunc	(F11.6)	Value of the objective function at the solution (obj_func)	[ucd=stat.fit.param]
+#Column	goodness	(D14.7)	Goodness of fit in the Hipparcos sense (goodness_of_fit)	[ucd=stat.fit.goodness]
+#Column	Signi	(F10.6)	The significance of the solution (i.e. how worth keeping a model is) (significance)	[ucd=stat.fit.param]
+#Column	Flags	(I3)	Quality flag for the achieved NSS solution (flags) (G2)	[ucd=meta.code.qual]
+#Column	_RA.icrs	(F15.11)	Right ascension (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.ra]
+#Column	_DE.icrs	(F15.11)	Declination (ICRS) at Epoch=J2000, proper motions taken into account	[ucd=pos.eq.dec]

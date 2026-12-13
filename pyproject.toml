@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=58.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ucac2-9255556-peer-check"
+version = "1.0.0"
+description = "Friendly, pre-registered independent blind peer verification of the reported quiet mass-gap compact object candidate around UCAC2 9255556 (Gaia DR3 6077537779376095104 / TIC 15530449)"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "requests>=2.28",
+    "pytest>=7.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

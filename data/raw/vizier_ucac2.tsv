@@ -1,0 +1,60 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:53:16 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:53:17	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F289%2Fout&2UCAC=9255556&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	MaxTuples=50000	
+
+#RESOURCE=yCat_1289
+#Name: I/289
+#Title: UCAC2 Catalogue (Zacharias+ 2004)
+#INFO	ivoid=ivo://cds.vizier/i/289	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/289	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2004AJ....127.3043Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2004	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/289	    Dataset landing page
+#INFO	publication_date=2024-11-05	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	I_289_out:
+#Name: I/289/out
+#Title: output
+#Column	2UCAC	(A8)	[00000001,48330571] UCAC designation (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Right ascension (degrees), J2000, Ep=J2000 (2)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RAJ2000	(I3)	Minimal mean error on RAdeg (3)	[ucd=stat.error;pos.eq.ra]
+#Column	DEJ2000	(F11.7)	Declination (degrees), J2000, Ep=J2000 (2)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DEJ2000	(I3)	Minimal mean error on DEdeg (3)	[ucd=stat.error;pos.eq.dec]
+#Column	ePos	(I3)	Error of original UCAC observation (4)	[ucd=stat.error;obs.param;obs]
+#Column	UCmag	(F5.2)	Magnitude in UCAC system (579-642nm) (5)	[ucd=phot.mag;em.opt]
+#Column	No	(I2)	Number of UCAC observations for the star	[ucd=meta.number]
+#Column	Nc	(I2)	Number of catalog positions used for pmRA, pmDE	[ucd=meta.number]
+#Column	cfl	(I2)	Major catalogs used in pmRA, pmDE (6)	[ucd=meta.id;meta.dataset]
+#Column	EpRA	(F8.3)	Central epoch for mean RA (3)	[ucd=time.epoch]
+#Column	EpDE	(F8.3)	Central epoch for mean Declination (3)	[ucd=time.epoch]
+#Column	pmRA	(F7.1)	Proper motion in RA(*cos(Dec)) (7)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F4.1)	Mean error on pmRA (8)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)	Proper motion in Dec	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F4.1)	Mean error on pmDE (8)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	qpmRA	(F5.2)	Goodness of fit for pmRA (8)	[ucd=stat.fit.goodness]
+#Column	qpmDE	(F5.2)	Goodness of fit for pmDE (8)	[ucd=stat.fit.goodness]
+#Column	2Mkey	(I10)	2MASS (II/246) Unique source identifier	[ucd=meta.id.cross]
+#Column	Jmag	(F6.3)	? J magnitude (1.2um) from 2MASS	[ucd=phot.mag;em.IR.J]
+#Column	Hmag	(F6.3)	? H magnitude (1.6um) from 2MASS	[ucd=phot.mag;em.IR.H]
+#Column	Kmag	(F6.3)	? K magnitude (2.2um) from 2MASS	[ucd=phot.mag;em.IR.K]
+#Column	phf	(I3)	2MASS photometric quality flag (9)	[ucd=meta.code.qual;phot]
+#Column	ccf	(I3)	2MASS confusion flag (10)	[ucd=meta.code]
+2UCAC	RAJ2000	e_RAJ2000	DEJ2000	e_DEJ2000	ePos	UCmag	No	Nc	cfl	EpRA	EpDE	pmRA	e_pmRA	pmDE	e_pmDE	qpmRA	qpmDE	2Mkey	Jmag	Hmag	Kmag	phf	ccf
+ 	deg	mas	deg	mas	mas	mag	 	 	 	yr	yr	mas/yr	mas/yr	mas/yr	mas/yr	 	 	 	mag	mag	mag	 	
+--------	-----------	---	-----------	---	---	-----	--	--	--	--------	--------	-------	----	-------	----	-----	-----	----------	------	------	------	---	---
+09255556	185.4364418	 15	-52.3430237	 15	 13	11.75	 4	 2	 1	1998.121	1998.121	  -16.1	 6.0	   -1.0	 6.0	 1.00	 1.00	 504947854	10.004	 9.398	 9.244	  0	  0
+

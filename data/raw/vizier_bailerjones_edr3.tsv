@@ -1,0 +1,49 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:10 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:10	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F352%2Fgedr3dis&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1352
+#Name: I/352
+#Title: Distances to 1.47 billion stars in Gaia EDR3 (Bailer-Jones+, 2021)
+#INFO	ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/352	    IVOID of underlying data collection
+#INFO	creator=Bailer-Jones C.A.L.	    First author or institution
+#INFO	cites=bibcode:2021AJ....161..147B	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/352	    Dataset landing page
+#INFO	publication_date=2024-01-08	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2016.000:	ICRS
+#Table	I_352_gedr3dis:
+#Name: I/352/gedr3dis
+#Title: Estimating distances from parallaxes (1467744818 sources)
+#Column	_r	(F6.3)	Distance from center (185.43644180000-52.34302370000)[ICRS], at Epoch=J2016.0	[ucd=pos.angDistance]
+#Column	Source	(I19)	Source identifier, identical to the Gaia-EDR3 source_id (id)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F15.11)	Barycentric right ascension (ICRS) at Ep=2016.0 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F15.11)	Barycentric declination (ICRS) at Ep=2016.0 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	rgeo	(F15.8)	? Median of the geometric distance posterior (r_med_geo)	[ucd=pos.distance;stat.mean]
+#Column	b_rgeo	(F14.8)	? 16th percentile of the geometric distance posterior (r_lo_geo)	[ucd=pos.distance;stat.min]
+#Column	B_rgeo	(F14.8)	? 84th percentile of the geometric distance posterior (r_hi_geo)	[ucd=pos.distance;stat.max]
+#Column	rpgeo	(F15.8)	? Median of the photogeometric distance posterior (r_med_photogeo)	[ucd=pos.distance;stat.mean]
+#Column	b_rpgeo	(F14.8)	? 16th percentile of the photogeometric distance posterior (r_lo_photogeo)	[ucd=pos.distance;stat.min]
+#Column	B_rpgeo	(F14.8)	? 84th percentile of the photogeometric distance posterior (r_hi_photogeo)	[ucd=pos.distance;stat.max]
+#Column	Flag	(I5)	Flag (flag) (1)	[ucd=meta.code]
+_r	Source	RA_ICRS	DE_ICRS	rgeo	b_rgeo	B_rgeo	rpgeo	b_rpgeo	B_rpgeo	Flag
+arcsec	 	deg	deg	pc	pc	pc	pc	pc	pc	
+------	-------------------	---------------	---------------	---------------	--------------	--------------	---------------	--------------	--------------	-----
+10.791	6077537775071475072	185.43935904301	-52.34543383682	  3853.16870000	 2191.58398000	 9402.55566000	  7176.16895000	 5888.81201000	 8601.17090000	11033
+ 0.154	6077537779376095104	185.43637246660	-52.34302905604	  1401.48877000	 1353.28613000	 1448.53821000	  1414.73267000	 1367.31958000	 1464.97644000	10033
+

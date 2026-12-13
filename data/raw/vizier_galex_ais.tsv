@@ -1,0 +1,122 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:54:58 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:54:58	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F335%2Fgalex_ais&-c=185.43644180+-52.34302370&-c.rs=30&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=30.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_2335
+#Name: II/335
+#Title: Revised catalog of GALEX UV sources (GUVcat_AIS GR6+7) (Bianchi+ 2017)
+#INFO	ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/335	    IVOID of underlying data collection
+#INFO	creator=Bianchi L.	    First author or institution
+#INFO	cites=bibcode:2017ApJS..230...24B	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2017	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/335	    Dataset landing page
+#INFO	publication_date=2023-12-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	II_335_galex_ais:
+#Name: II/335/galex_ais
+#Title: the revised GALEX catalog of UV sources (GUVcat_AIS) from GR6+7 (82,992,086 sources)
+#Column	_r	(F6.3)	Distance from center (185.436442-52.343024)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F10.6)	Source's right ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Source's declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	Name	(a22)	GALEX identifier in JHHMMSS.s+DDMMSS format; column added by CDS	[ucd=meta.id]
+#Column	objid	(I19)	GALEX identifier for the source (objid)	[ucd=meta.id;meta.main]
+#Column	phID	(I19)	Pointer to photoExtract Table (id of original observation on which the measurement was taken) (photoextractid)	[ucd=meta.id]
+#Column	Cat	(A3)	Survey type (always "AIS" = All-sky Imaging Survey) (mpstype)	[ucd=meta.id;meta.dataset]
+#Column	RAfdeg	(F10.6)	RA of center of field (avaspra)	[ucd=pos.eq.ra]
+#Column	DEfdeg	(F10.6)	DE of center of field (avaspdec)	[ucd=pos.eq.dec]
+#Column	FUVexp	(F6.2)	[30/709] FUV exposure time	[ucd=time.duration;obs.exposure]
+#Column	NUVexp	(F7.2)	[30/1134] NUV exposure time	[ucd=time.duration;obs.exposure]
+#Column	GLON	(F8.4)	Galactic longitude	[ucd=pos.galactic.lon]
+#Column	GLAT	(F8.4)	Galactic latitude	[ucd=pos.galactic.lat]
+#Column	tile	(I5)	[50000/50491] Tile number (tilenum)	[ucd=obs.field]
+#Column	img	(I4)	[33/3172] Image number (img)	[ucd=meta.id]
+#Column	sv	(I2)	[1/99] Number of subvisit if exposure was divided (subvisit)	[ucd=meta.id]
+#Column	r.fov	(F9.6)	[/0.6] Distance of source from center of the field (fov_radius)	[ucd=pos.angDistance]
+#Column	Obs	(I1)	[1] Observation type (1=multi) (type)	[ucd=meta.note]
+#Column	b	(I1)	[1/3] bands: 1=NUV, 2=FUV, 3=both (band)	[ucd=meta.code]
+#Column	E(B-V)	(F7.4)	[0.0007/0.5] E(B-V) Galactic Reddening (from Schlegel+ 1998ApJ...500..525S maps) (E_bv)	[ucd=phot.color.excess]
+#Column	Sp?	(I1)	[0/1] 1 if a spectrum exists (istherespectrum)	[ucd=meta.code]
+#Column	chkf	(I1)	[0/1] Astrometry check type (chkobj_type)	[ucd=meta.code]
+#Column	FUVmag	(F7.4)	[10.6/23.8]? GALEX FUV calibrated magnitude in AB system (fuv_mag)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUVmag	(F7.4)	[0.001/0.6]? FUV mag error (fuv_magerr)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUVmag	(F7.4)	[9.6/24.5] GALEX NUV calibrated magnitude in AB system (nuv_mag)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUVmag	(F7.4)	[0.0007/0.5] NUV mag error (nuv_magerr)	[ucd=stat.error;phot.mag]
+#Column	FUV.a	(F7.4)	[-8.2/5]? FUV Kron-like elliptical aperture magnitude (fuv_mag_auto)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.a	(F7.4)	[0.001/0.6]? FUV RMS error for AUTO magnitude (fuv_magerr_auto)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.a	(F8.4)	[-10.5/4.4] NUV Kron-like elliptical aperture magnitude (nuv_mag_auto)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.a	(F7.4)	[0.0007/0.5] NUV RMS error for AUTO magnitude (nuv_magerr_auto)	[ucd=stat.error]
+#Column	FUV.4	(F7.4)	[-7.2/99]? FUV mag aperture (8 pix diameter) (fuv_mag_aper_4)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.4	(F9.4)	[0.002/4911]? FUV mag aperture error (8 pix diameter) (fuv_magerr_aper_4)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.4	(F7.4)	[-7.5/99] NUV mag aperture (8 pix diameter) (nuv_mag_aper_4)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.4	(F9.4)	[0.001/2559] NUV mag aperture error (8 pix diameter) (nuv_magerr_aper_4)	[ucd=stat.error]
+#Column	FUV.6	(F7.4)	[-7.4/99]? FUV mag aperture (17 pix diameter) (fuv_mag_aper_6)	[ucd=phot.mag;em.UV.100-200nm]
+#Column	e_FUV.6	(F10.4)	[0.001/37286]? FUV mag aperture error (17 pix diameter) (fuv_magerr_aper_6)	[ucd=stat.error;phot.mag;em.UV.100-200nm]
+#Column	NUV.6	(F7.4)	[-8.3/99] NUV mag aperture (17 pix diameter) (nuv_mag_aper_6)	[ucd=phot.mag;em.UV.200-300nm]
+#Column	e_NUV.6	(F13.4)	[0.001/15473111] NUV mag aperture error (17 pix diameter) (nuv_magerr_aper_6)	[ucd=stat.error]
+#Column	Fafl	(I3)	[0/416]? FUV artifact flag (logical OR near source) (fuv_artifact)	[ucd=meta.code]
+#Column	Nafl	(I3)	[0/913] NUV artifact flag (logical OR near source) (nuv_artifact)	[ucd=meta.code]
+#Column	Fexf	(I2)	[0/19]? Extraction flags for FUV band (fuv_flags)	[ucd=meta.code]
+#Column	Nexf	(I2)	[0/51] Extraction flags for NUV band (nuv_flags)	[ucd=meta.code]
+#Column	Fflux	(F12.5)	[1/201899]? FUV calibrated flux (fuv_flux)	[ucd=phot.flux;em.UV]
+#Column	e_Fflux	(F11.5)	[0.5/18719]? FUV flux error (fuv_fluxerr)	[ucd=stat.error]
+#Column	Nflux	(F12.5)	[0.6/202886] NUV calibrated flux (nuv_flux)	[ucd=phot.flux;em.UV]
+#Column	e_Nflux	(F10.5)	[0.2/3649] NUV flux error (nuv_fluxerr)	[ucd=stat.error]
+#Column	FXpos	(F7.2)	? Source position in FUV image along x (fuv_x_image)	[ucd=pos.cartesian.x;instr.det]
+#Column	FYpos	(F7.2)	? Source position in UV image along y (fuv_y_image)	[ucd=pos.cartesian.y;instr.det]
+#Column	NXpos	(F7.2)	Source position in NUV image along x (nuv_x_image)	[ucd=pos.cartesian.x;instr.det]
+#Column	NYpos	(F7.2)	Source position in NUV image along y (nuv_y_image)	[ucd=pos.cartesian.y;instr.det]
+#Column	Fima	(F8.3)	? Source FWHM in FUV assuming a gaussian core (fuv_fwhm_image)	[ucd=phys.angSize]
+#Column	Nima	(F7.3)	Source FWHM in NUV assuming a gaussian core (nuv_fwhm_image)	[ucd=phys.angSize]
+#Column	Fr	(F9.6)	[-0.2/0.3]? Source FWHM in FUV assuming a gaussian core (fuv_fwhm_world)	[ucd=phys.angSize]
+#Column	Nr	(F9.6)	[-0.1/0.5] Source FWHM in NUV assuming a gaussian core (nuv_fwhm_world)	[ucd=phys.angSize]
+#Column	nS/G	(F7.4)	Star/galaxy classifier from NUV (nuv_class_star)	[ucd=src.class.starGalaxy]
+#Column	fS/G	(F7.4)	? Star/galaxy classifier from FUV (fuv_class_star)	[ucd=src.class.starGalaxy]
+#Column	nell	(F7.4)	1-b/a in NUV (nuv_ellipticity)	[ucd=src.ellipticity]
+#Column	fell	(F7.4)	? 1-b/a in FUV (fuv_ellipticity)	[ucd=src.ellipticity]
+#Column	nPA	(F6.2)	Position angle in NUV (nuv_theta_j2000)	[ucd=pos.posAng]
+#Column	e_nPA	(F6.2)	[-90/] Position angle error in NUV (nuv_errtheta_j2000)	[ucd=stat.error]
+#Column	fPA	(F6.2)	? Position angle in FUV (fuv_theta_j2000)	[ucd=pos.posAng]
+#Column	e_fPA	(F6.2)	[-90/]? Position angle error in FUV (fuv_errtheta_j2000)	[ucd=stat.error]
+#Column	Fnr	(E8.1)	[/965]? FUV FWHM IMAGE value from -fd-ncat.fits (fuv_ncat_fwhm_image) (4)	[ucd=phys.angSize]
+#Column	F3r	(E8.1)	[/1.98E7]? FUV flux radius (fuv_ncat_flux_rad_3) (4)	[ucd=phys.angSize;src]
+#Column	Nar	(F8.5)	[3.5/13.2] Kron apertures in units of a or b (nuv_kron_radius)	[ucd=phys.angSize;src]
+#Column	Narms	(F9.6)	[0.0002/0.1] Profile RMS along major axis (nuv_a_world)	[ucd=phys.angSize.smajAxis]
+#Column	Nbrms	(F9.6)	[0.00004/0.06] Profile RMS along minor axis (nuv_b_world)	[ucd=phys.angSize.sminAxis]
+#Column	Far	(F8.5)	[3.5/11]? Kron apertures in units of a or b (fuv_kron_radius)	[ucd=phys.angSize;src]
+#Column	Farms	(F9.6)	[0.0002/0.06]? Profile RMS along major axis (fuv_a_world)	[ucd=phys.angSize.smajAxis]
+#Column	Fbrms	(F9.6)	[0.0001/0.03]? Profile RMS along minor axis (fuv_b_world)	[ucd=phys.angSize.sminAxis]
+#Column	NUVw	(F5.1)	[0/964] NUV effective exposure (flat-field response value) at the source position (nuv_weight)	[ucd=time.expo]
+#Column	FUVw	(F5.1)	[0/700] FUV effective exposure (fuv_weight)	[ucd=time.expo]
+#Column	Prob	(D12.5)	? Probability of the FUVxNUV match (prob)	[ucd=stat.probability]
+#Column	Sep	(F5.2)	[0/7.1]? Separation between FUV and NUV position of the source in the same observation (sep)	[ucd=pos.angDistance]
+#Column	Nerr	(F5.2)	[0.4/3.3] Position error of the source in the NUV image (nuv_poserr)	[ucd=stat.error;pos]
+#Column	Ferr	(F5.2)	[0.4/2.4]? Position error of the source in the FUV image (fuv_poserr)	[ucd=stat.error;pos]
+#Column	Ierr	(F5.2)	[0.4/3.4]? Inter-band position error (ib_poserr)	[ucd=stat.error;pos]
+#Column	Nperr	(F5.2)	[0.001/2.8] NUV Poisson position error (nuv_pperr)	[ucd=stat.error;pos]
+#Column	Fperr	(F5.2)	[0.001/1.6]? FUV Poisson position error (fuv_pperr)	[ucd=stat.error;pos]
+#Column	CV	(A1)	[CV] Whether the source comes from a coadd or visit (corv)	[ucd=meta.code]
+#Column	G	(I2)	[-1/1] Neighbours rank (grank) (1)	[ucd=meta.note]
+#Column	N	(I2)	[1/12] Number of sources within 2.5", if this is a primary (ngrank)	[ucd=meta.number]
+#Column	primid	(I19)	objid of the primary (only of use for the "plus" catalog) (primgid)	[ucd=meta.id.assoc]
+#Column	groupid	(a239)	objid's of all sources (AIS) within 2.5", concatenated by "+" (groupgid)	[ucd=meta.id.assoc]
+#Column	Gd	(I2)	[-1/1] as for "G" (grank), but based on distance criterion (grankdist) (1)	[ucd=meta.note]
+#Column	Nd	(I2)	[1/12] as for "N" (ngrank), but based on distance criterion (ngrankdist)	[ucd=meta.number]
+#Column	primidd	(I19)	objid of the closest primary, based on distance criterion (primgiddist)	[ucd=meta.id.assoc]
+#Column	groupidd	(a239)	objid's of all sources (AIS) within 2.5", based on distance criterion (groupgiddist)	[ucd=meta.id.assoc]
+#Column	groupTot	(a239)	objid's of all sources within 2.5" (groupgidtot)	[ucd=meta.id.assoc]
+#Column	OName	(a31)	Extended object? (if not: "N") (inlargeobj) (2)	[ucd=meta.id.assoc]
+#Column	Size	(F8.2)	[/38740]? Size of the extended object (largeobjsize) (3)	[ucd=phys.angSize]

@@ -1,0 +1,80 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:05 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:05	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IX%2F69%2Fxmm4d13s&-c=185.43644180+-52.34302370&-c.rs=60&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=60.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_9069
+#Name: IX/69
+#Title: XMM-Newton Serendipitous Source Catalogue 4XMM-DR13 (Webb+, 2023)
+#INFO	ivoid=ivo://cds.vizier/ix/69	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/69	    IVOID of underlying data collection
+#INFO	creator=Webb N.A.	    First author or institution
+#INFO	cites=bibcode:2020A&A...641A.136W	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/69	    Dataset landing page
+#INFO	publication_date=2024-06-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H:	ICRS
+#Table	IX_69_xmm4d13s:
+#Name: IX/69/xmm4d13s
+#Title: The 4XMM-DR13 Catalog, "slim" version
+#Column	_r	(F6.3)	Distance from center (185.436442-52.343024)[ICRS]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	Source	(I15)	[200001101010001/209119905010217] Unique source index (SRCID)	[ucd=meta.id]
+#Column	4XMM	(A16)	Unique source name (JHHMMSS.s+DDMMSS) (IAUNAME)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Mean source right ascension (ICRS) (SC_RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Mean source declination (ICRS) (SC_DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	ePos	(F9.6)	[0.03/20] Mean error on position (SC_POSERR)	[ucd=stat.error]
+#Column	srcML	(D12.5)	Source detection likelihood (SC_DET_ML) (2)	[ucd=stat.likelihood;instr.saturation]
+#Column	Flux1	(D12.5)	Mean flux in 0.2-0.5keV band (SC_EP_1_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux1	(D12.5)	Mean error on Flux1 (SC_EP_1_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux2	(D12.5)	Mean flux in 0.5-1.0keV band (SC_EP_2_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux2	(D12.5)	Mean error on Flux2 (SC_EP_2_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux3	(D12.5)	Mean flux in 1.0-2.0keV band (SC_EP_3_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux3	(D12.5)	Mean error on Flux3 (SC_EP_3_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux4	(D12.5)	Mean flux in 2.0-4.5keV band (SC_EP_4_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux4	(D12.5)	Mean error on Flux4 (SC_EP_4_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux5	(D12.5)	Mean flux in 4.5-12keV band (SC_EP_5_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux5	(D12.5)	Mean error on Flux5 (SC_EP_5_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux8	(D12.5)	Mean flux in 0.2-12keV band (SC_EP_8_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux8	(D12.5)	Mean error on Flux8 (SC_EP_8_FLUX_ERR)	[ucd=stat.error]
+#Column	Flux9	(D12.5)	? Mean flux in 0.5-4.5keV band (SC_EP_9_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux9	(D12.5)	? Mean error on Flux9 (SC_EP_9_FLUX_ERR)	[ucd=stat.error]
+#Column	HR1	(F9.6)	[-1/1]? Hardness ratio, bands 1,2 (SC_HR1) (1)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR1	(D12.5)	? Mean error on HR1 (SC_HR1_ERR)	[ucd=stat.error]
+#Column	HR2	(F9.6)	[-1/1]? Hardness ratio, bands 2,3 (SC_HR2) (1)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR2	(D12.5)	? Mean error on HR2 (SC_HR2_ERR)	[ucd=stat.error]
+#Column	HR3	(F9.6)	[-1/1]? Hardness ratio, bands 3,4 (SC_HR3) (1)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR3	(D12.5)	? Mean error on HR3 (SC_HR3_ERR)	[ucd=stat.error]
+#Column	HR4	(F9.6)	[-1/1]? Hardness ratio, bands 4,5 (SC_HR4) (1)	[ucd=phot.flux;arith.ratio]
+#Column	e_HR4	(D12.5)	? Mean error on HR4 (SC_HR4_ERR)	[ucd=stat.error]
+#Column	ext	(F9.6)	Total band extent (SC_EXTENT)	[ucd=phys.angSize]
+#Column	e_ext	(F10.6)	? Mean error on ext (SC_EXT_ERR)	[ucd=stat.error]
+#Column	extML	(D12.5)	Detection likelihood of the extended source (SC_EXT_ML) (3)	[ucd=stat.likelihood;instr.saturation]
+#Column	Cst	(F9.6)	[0/1]? Constant probability (SC_CHI2PROB) (4)	[ucd=stat.fit.goodness]
+#Column	Fvar	(F12.6)	? fractional excess variance of the unique source (SC_FVAR) (6)	[ucd=src.var.index]
+#Column	e_Fvar	(F12.6)	? Mean error on Fvar (SC_FVARERR)	[ucd=stat.error]
+#Column	V	(I1)	[0/1] Variability flag (V=1) (SC_VAR_FLAG)	[ucd=meta.code;src.var]
+#Column	S	(I1)	[0/4] summary flag, 0=best (SC_SUM_FLAG) (5)	[ucd=meta.code.qual]
+#Column	F8min	(D12.5)	Minimum flux in 0.5-4.5keV band (SC_EP_8_FMIN)	[ucd=phot.flux;em.X-ray.medium;stat.min]
+#Column	e_F8min	(D12.5)	Mean error on F8min (SC_EP_8_FMIN_ERR)	[ucd=stat.error]
+#Column	F8max	(D12.5)	Maximum flux in 0.5-4.5keV band (SC_EP_8_FMAX)	[ucd=phot.flux;em.X-ray.medium;stat.max]
+#Column	e_F8max	(D12.5)	Mean error on F8max (SC_EP_8_FMAX_ERR)	[ucd=stat.error]
+#Column	MJD0	(F10.4)	[51575/59912] Date of first observation (MJD) (MJD_FIRST)	[ucd=time.epoch]
+#Column	MJD1	(F10.4)	[51575/59913] Date of last observation (MJD) (MJD_LAST)	[ucd=time.epoch]
+#Column	Nd	(I2)	[1/90]? Number of detections (N_DETECTIONS)	[ucd=meta.number]
+#Column	c	(I1)	[0/1] (CONFUSED) Confusion flag (CONFUSED) (7)	[ucd=meta.code]
+#Column	uIRAP	(A54)	URL for details at IRAP (WEBPAGE_URL)	[ucd=meta.ref.url]
+#Column	xcatDB	(a6)	Show details from the Xcat-DB about that source	[ucd=meta.ref.url]

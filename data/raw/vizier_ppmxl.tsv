@@ -1,0 +1,66 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:55:04 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:55:04	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F317%2Fsample&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1317
+#Name: I/317
+#Title: The PPMXL Catalog (Roeser+ 2010)
+#INFO	ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/317	    IVOID of underlying data collection
+#INFO	creator=Roeeser S.	    First author or institution
+#INFO	cites=bibcode:2010AJ....139.2440R	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2010	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/317	    Dataset landing page
+#INFO	publication_date=2024-10-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	I_317_sample:
+#Name: I/317/sample
+#Title: Example of formatted output
+#Column	_r	(F6.3)	Distance from center (185.436442-52.343024)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	PPMXL	(I19)	Identifier (5)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right Ascension J2000.0, epoch 2000.0	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination J2000.0, epoch 2000.0	[ucd=pos.eq.dec;meta.main]
+#Column	pmRA	(F7.1)	Proper Motion in RA*cos(DEdeg)	[ucd=pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)	Proper Motion in Dec	[ucd=pos.pm;pos.eq.dec]
+#Column	epRA	(F7.2)	Mean Epoch (RA)	[ucd=time.epoch]
+#Column	epDE	(F7.2)	Mean Epoch (Dec)	[ucd=time.epoch]
+#Column	e_RAJ2000	(I3)	Mean error in RA*cos(DEdeg) at mean epoch (6)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(I3)	Mean error in Dec at mean epoch (6)	[ucd=stat.error;pos.eq.dec]
+#Column	e_pmRA	(F4.1)	Mean error in pmRA*cos(DEdeg)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	e_pmDE	(F4.1)	Mean error in pmDec	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	Jmag	(F6.3)	? J magnitude from 2MASS (Cat. II/246)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	? J total magnitude uncertainty	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	? H magnitude from 2MASS (Cat. II/246)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	? H total magnitude uncertainty	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	? Ks magnitude from 2MASS (Cat. II/246)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	? Ks total magnitude uncertainty	[ucd=stat.error;phot.mag]
+#Column	b1mag	(F5.2)	? B mag from USNO-B, first epoch (1)	[ucd=phot.mag;em.opt.B]
+#Column	b2mag	(F5.2)	? B mag from USNO-B, second epoch (1)	[ucd=phot.mag;em.opt.B]
+#Column	r1mag	(F5.2)	? R mag from USNO-B, first epoch (1)	[ucd=phot.mag;em.opt.R]
+#Column	r2mag	(F5.2)	? R mag from USNO-B, second epoch (1)	[ucd=phot.mag;em.opt.R]
+#Column	imag	(F5.2)	? I mag from USNO-B (1)	[ucd=phot.mag;em.opt.I]
+#Column	Smags	(a5)	[0-8 -] Surveys used for USNO-B magnitudes (2)	[ucd=meta.id]
+#Column	No	(I2)	? Number of observations used (4)	[ucd=meta.number]
+#Column	fl	(I2)	Flags (3)	[ucd=meta.note]
+#Column	2M	(A2)	Display the 2MASS data (Cutri et al. 2003, Cat. II/246)	[ucd=meta.ref.url]
+#Column	NOMAD	(a5)	Display the NOMAD data (Zacharias et al. 2005, Cat. I/297)	[ucd=meta.ref.url]
+_r	PPMXL	RAJ2000	DEJ2000	pmRA	pmDE	epRA	epDE	e_RAJ2000	e_DEJ2000	e_pmRA	e_pmDE	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	b1mag	b2mag	r1mag	r2mag	imag	Smags	No	fl	2M	NOMAD
+arcsec	 	deg	deg	mas/yr	mas/yr	yr	yr	mas	mas	mas/yr	mas/yr	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	 	
+------	-------------------	----------	----------	-------	-------	-------	-------	---	---	----	----	------	------	------	------	------	------	-----	-----	-----	-----	-----	-----	--	--	--	-----
+ 0.003	5871406152453786815	185.436442	-52.343023	  -11.4	    0.0	1999.79	1999.79	 19	 19	 9.5	 9.5	10.004	 0.023	 9.398	 0.024	 9.244	 0.023	13.17	     	11.99	     	     	     	 6	10	2M	NOMAD
+10.268	5871406155941887107	185.439315	-52.345272	   26.7	   -4.3	1984.13	1984.13	133	133	26.1	26.1	      	      	      	      	      	      	     	20.07	     	20.04	18.18	     	 3	 0	2M	NOMAD
+

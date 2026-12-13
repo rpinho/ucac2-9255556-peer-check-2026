@@ -1,0 +1,99 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:54:50 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:54:50	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F322A%2Fout&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1322
+#Name: I/322A
+#Title: UCAC4 Catalogue (Zacharias+, 2012)
+#INFO	ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/322a	    IVOID of underlying data collection
+#INFO	creator=Zacharias N.	    First author or institution
+#INFO	cites=bibcode:2013AJ....145...44Z	    Article or Data origin sources
+#INFO	journal=AJ	    Journal name
+#INFO	original_date=2013	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/322A	    Dataset landing page
+#INFO	publication_date=2025-08-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	I_322A_out:
+#Name: I/322A/out
+#Title: UCAC4 output (out of 113780093 stars)
+#Column	_r	(F6.3)	Distance from center (185.4364418-52.3430237)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	UCAC4	(a10)	UCAC4 recommended identifier (ZZZ-NNNNNN) (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F11.7)	Mean right ascension , Ep=J2000 (2)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RAJ2000	(I3)	Mean error of RAdeg at mean epoch	[ucd=stat.error;pos.eq.ra]
+#Column	DEJ2000	(F11.7)	Mean declination , Ep=J2000 (2)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DEJ2000	(I3)	Mean error of DEdeg at mean epoch	[ucd=stat.error;pos.eq.dec]
+#Column	ePos	(I4)	Total mean error on position at Ep=J2000 (3)	[ucd=stat.error;pos]
+#Column	EpRA	(F7.2)	Central epoch for mean RA	[ucd=time.epoch]
+#Column	EpDE	(F7.2)	Central epoch for mean Declination	[ucd=time.epoch]
+#Column	f.mag	(F6.3)	? UCAC fit model magnitude (579-642nm) (4)	[ucd=phot.mag;em.opt]
+#Column	a.mag	(F6.3)	? UCAC aperture magnitude (579-642nm) (4)	[ucd=phot.mag;em.opt]
+#Column	e_a.mag	(F5.2)	? Mean error on f.mag and a.mag (5)	[ucd=stat.error]
+#Column	of	(I1)	[0/9] UCAC4 object classification flag (6)	[ucd=meta.code]
+#Column	db	(I2)	[0/36] UCAC4 double star flag (7)	[ucd=meta.code]
+#Column	Na	(I2)	[0/71] Number of UCAC observations for the star	[ucd=meta.number]
+#Column	Nu	(I2)	[0/70] Number of used UCAC observations (8)	[ucd=meta.number]
+#Column	Nc	(I2)	[1/38] Number of catalog positions used for pm	[ucd=meta.number]
+#Column	pmRA	(F7.1)	? Proper motion in RA(*cos(Dec)) (9)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F4.1)	? Mean error on pmRA (9)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F7.1)	? Proper motion in Dec (9)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F4.1)	? Mean error on pmDE (9)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	MPOS1	(I9)	[1/182895114] Unique star ID number (10)	[ucd=meta.id]
+#Column	UCAC2	(a10)	UCAC2 (Cat. I/289) designation (ZZZ-NNNNNN)	[ucd=meta.id]
+#Column	Tycho-2	(a12)	Tycho-2 (Cat. I/259) designation (FFFF-NNNNN-N)	[ucd=meta.id]
+#Column	2Mkey	(I10)	? 2MASS (Cat. II/246) Unique source identifier	[ucd=meta.id.cross]
+#Column	Jmag	(F6.3)	? 2MASS J magnitude (1.2um)	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F5.2)	? Mean error (rounded to 0.01mag)	[ucd=stat.error;phot.mag]
+#Column	q_Jmag	(A2)	[0,58]? J-band quality-confusion flag (11)	[ucd=meta.code.qual]
+#Column	Hmag	(F6.3)	? 2MASS H magnitude (1.6um)	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F5.2)	? Mean error (rounded to 0.01mag)	[ucd=stat.error;phot.mag]
+#Column	q_Hmag	(A2)	[0,58]? H-band quality-confusion flag (11)	[ucd=meta.code.qual]
+#Column	Kmag	(F6.3)	? 2MASS Ks magnitude (2.2um)	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F5.2)	? Mean error (rounded to 0.01mag)	[ucd=stat.error;phot.mag]
+#Column	q_Kmag	(A2)	[0,58]? K-band quality-confusion flag (11)	[ucd=meta.code.qual]
+#Column	Bmag	(F6.3)	? B magnitude from APASS (12)	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(I2)	? Estimated error on Bmag (12)	[ucd=stat.error;phot.mag]
+#Column	f_Bmag	(A1)	[.-] Actual or S/N estimated error (12)	[ucd=meta.code]
+#Column	Vmag	(F6.3)	? V magnitude from APASS (12)	[ucd=phot.mag;em.opt.V]
+#Column	e_Vmag	(I2)	? Estimated error on Vmag (12)	[ucd=stat.error;phot.mag]
+#Column	f_Vmag	(A1)	[.-] Actual or S/N estimated error (12)	[ucd=meta.code]
+#Column	gmag	(F6.3)	? g magnitude from APASS (12)	[ucd=phot.mag;em.opt.R]
+#Column	e_gmag	(I2)	? Estimated error on gmag (12)	[ucd=stat.error;phot.mag]
+#Column	f_gmag	(A1)	[.-] Actual or S/N estimated error (12)	[ucd=meta.code]
+#Column	rmag	(F6.3)	? r magnitude from APASS (12)	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(I2)	? Estimated error on rmag (12)	[ucd=stat.error;phot.mag]
+#Column	f_rmag	(A1)	[.-] Actual or S/N estimated error (12)	[ucd=meta.code]
+#Column	imag	(F6.3)	? i magnitude from APASS (12)	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(I2)	? Estimated error on imag (12)	[ucd=stat.error;phot.mag]
+#Column	f_imag	(A1)	[.-] Actual or S/N estimated error (12)	[ucd=meta.code]
+#Column	g	(I1)	[0,3] g-flag from SPM (13)	[ucd=meta.code]
+#Column	c	(I1)	[0,7] c-flag from SPM (14)	[ucd=meta.code]
+#Column	H	(I1)	[0/9] Hipparcos/Tycho flag (15)	[ucd=meta.code]
+#Column	A	(I1)	[0/8] AC2000 flag (16)	[ucd=meta.code]
+#Column	b	(I1)	[0/8] AGK2 Bonn match flag (16)	[ucd=meta.code]
+#Column	h	(I1)	[0/8] AGK2 Hamburg match flag (16)	[ucd=meta.code]
+#Column	Z	(I1)	[0/8] Zone astrographic match flag (16)	[ucd=meta.code]
+#Column	B	(I1)	[0/8] Black Birch match flag (16)	[ucd=meta.code]
+#Column	L	(I1)	[0/8] Lick Astrographic match flag (16)	[ucd=meta.code]
+#Column	N	(I1)	[0/8] NPM Lick match flag (16)	[ucd=meta.code]
+#Column	S	(I1)	[0/8] SPM Lick match flag (16)	[ucd=meta.code]
+#Column	LEDA	(I2)	LEDA I-band galaxy match (17)	[ucd=phys.angSize]
+#Column	2MX	(I2)	2MASX K-band match (18)	[ucd=phys.angSize;src]
+_r	UCAC4	RAJ2000	e_RAJ2000	DEJ2000	e_DEJ2000	ePos	EpRA	EpDE	f.mag	a.mag	e_a.mag	of	db	Na	Nu	Nc	pmRA	e_pmRA	pmDE	e_pmDE	MPOS1	UCAC2	Tycho-2	2Mkey	Jmag	e_Jmag	q_Jmag	Hmag	e_Hmag	q_Hmag	Kmag	e_Kmag	q_Kmag	Bmag	e_Bmag	f_Bmag	Vmag	e_Vmag	f_Vmag	gmag	e_gmag	f_gmag	rmag	e_rmag	f_rmag	imag	e_imag	f_imag	g	c	H	A	b	h	Z	B	L	N	S	LEDA	2MX
+arcsec	 	deg	mas	deg	mas	mas	yr	yr	mag	mag	mag	 	 	 	 	 	mas/yr	mas/yr	mas/yr	mas/yr	 	 	 	 	mag	mag	 	mag	mag	 	mag	mag	 	mag	cmag	 	mag	cmag	 	mag	cmag	 	mag	cmag	 	mag	cmag	 	 	 	 	 	 	 	 	 	 	 	 	[6arcsec]	arcsec
+------	----------	-----------	---	-----------	---	----	-------	-------	------	------	-----	-	--	--	--	--	-------	----	-------	----	---------	----------	------------	----------	------	-----	--	------	-----	--	------	-----	--	------	--	-	------	--	-	------	--	-	------	--	-	------	--	-	-	-	-	-	-	-	-	-	-	-	-	--	--
+ 0.015	189-070699	185.4364486	 13	-52.3430242	 13	  23	1990.03	1990.03	11.939	11.905	 0.04	0	 0	 4	 4	 2	   -6.1	 1.0	   -1.6	 1.0	 28285063	076-088390	            	 504947854	10.004	 0.02	05	 9.398	 0.02	05	 9.244	 0.02	05	13.600	 1	.	12.297	 2	.	12.925	 1	.	11.840	 2	.	11.441	 4	.	0	3	0	0	0	0	0	0	0	0	1	 0	 0
+

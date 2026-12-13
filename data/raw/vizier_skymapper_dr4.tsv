@@ -1,0 +1,165 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:54:57 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:54:57	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F379%2Fsmssdr4&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_2379
+#Name: II/379
+#Title: SkyMapper Southern Sky Survey. DR4 (Onken+, 2024)
+#INFO	ivoid=ivo://cds.vizier/ii/379	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ii/379	    IVOID of underlying data collection
+#INFO	creator=Onken C.A.	    First author or institution
+#INFO	cites=bibcode:2024arXiv240202015O	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/II/379	    Dataset landing page
+#INFO	publication_date=2024-02-27	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2000.000:	ICRS
+#Table	II_379_smssdr4:
+#Name: II/379/smssdr4
+#Title: SkyMapper DR4
+#Column	_r	(F6.3)	Distance from center (185.436442-52.343024)[ICRS], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	SMSS	(a18)	SkyMapper Southern Survey designation of the form SMSS Jhhmmss.ss+/-ddmmss.s derived from mean ICRS coordinates (smss_j)	[ucd=meta.id]
+#Column	RAICRS	(F10.6)	Mean ICRS Right Ascension of the object (ICRS, Ep=J2000) (raj2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F10.6)	Mean ICRS Declination of the object (ICRS, Ep=J2000) (dej2000)	[ucd=pos.eq.dec;meta.main]
+#Column	ObjectId	(I10)	Global unique object ID in the master table (object_id)	[ucd=meta.id;meta.main]
+#Column	e_RAICRS	(I4)	RMS variation around the mean Right Ascension (e_raj2000)	[ucd=stat.stdev;pos.eq.ra]
+#Column	e_DEICRS	(I4)	RMS variation around the mean Declination (e_dej2000)	[ucd=stat.stdev;pos.eq.dec]
+#Column	EpMean	(F10.4)	Mean MJD epoch of the observations (mean_epoch)	[ucd=time.epoch;stat.mean]
+#Column	e_EpMean	(F9.4)	RMS variation around the mean epoch (rms_epoch)	[ucd=stat.stdev;time.epoch]
+#Column	GLON	(F10.6)	Galactic longitude derived from ICRS coordinates. Not to be used as primary astrometric reference. (glon)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F10.6)	Galactic latitude derived from ICRS coordinates. Not to be used as primary astrometric reference. (glat)	[ucd=pos.galactic.lat]
+#Column	Niflags	(I8)	Total number of flagged pixels from bad or saturated or crosstalk-affected pixel masks across all observations (nimaflags)	[ucd=meta.code]
+#Column	flags	(I5)	Bitwise OR of Source Extractor flags across all observations (flags)	[ucd=meta.code]
+#Column	Ngood	(I5)	Number of observations used across all filters (ngood)	[ucd=meta.number]
+#Column	Ngoodmin	(I4)	Minimum number of observations used in any filter (excluding filters with 0 observations) (ngood_min)	[ucd=meta.number]
+#Column	flagsu	(I5)	Bitwise OR of Source Extractor flags from u-band measurements in photometry table (u_flags)	[ucd=meta.code]
+#Column	Niflagsu	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from u-band measurements in photometry table (u_nimaflags)	[ucd=meta.code]
+#Column	Ngoodu	(I4)	Number of u-band observations used (u_ngood)	[ucd=meta.number]
+#Column	Nnclipu	(I3)	Number of u-band observations with magnitudes clipped from the final PSF magnitude estimate (u_nclip)	[ucd=meta.number]
+#Column	flagsv	(I5)	Bitwise OR of Source Extractor flags from v-band measurements in photometry table (v_flags)	[ucd=meta.code]
+#Column	Niflagsv	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from v-band measurements in photometry table (v_nimaflags)	[ucd=meta.code]
+#Column	Ngoodv	(I4)	Number of v-band observations used (v_ngood)	[ucd=meta.number]
+#Column	Nnclipv	(I3)	Number of v-band observations with magnitudes clipped from the final PSF magnitude estimate (v_nclip)	[ucd=meta.number]
+#Column	flagsg	(I5)	Bitwise OR of Source Extractor flags from g-band measurements in photometry table (g_flags)	[ucd=meta.code]
+#Column	Niflagsg	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from g-band measurements in photometry table (g_nimaflags)	[ucd=meta.code]
+#Column	Ngoodg	(I4)	Number of g-band observations used (g_ngood)	[ucd=meta.number]
+#Column	Nnclipg	(I3)	Number of g-band observations with magnitudes clipped from the final PSF magnitude estimate (g_nclip)	[ucd=meta.number]
+#Column	flagsr	(I5)	Bitwise OR of Source Extractor flags from r-band measurements in photometry table (r_flags)	[ucd=meta.code]
+#Column	Niflagsr	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from r-band measurements in photometry table (r_nimaflags)	[ucd=meta.code]
+#Column	Ngoodr	(I4)	Number of r-band observations used (r_ngood)	[ucd=meta.number]
+#Column	Nnclipr	(I3)	Number of r-band observations with magnitudes clipped from the final PSF magnitude estimate (r_nclip)	[ucd=meta.number]
+#Column	flagsi	(I5)	Bitwise OR of Source Extractor flags from i-band measurements in photometry table (i_flags)	[ucd=meta.code]
+#Column	Niflagsi	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from i-band measurements in photometry table (i_nimaflags)	[ucd=meta.code]
+#Column	Ngoodi	(I4)	Number of i-band observations used (i_ngood)	[ucd=meta.number]
+#Column	Nnclipi	(I3)	Number of i-band observations with magnitudes clipped from the final PSF magnitude estimate (i_nclip)	[ucd=meta.number]
+#Column	flagsz	(I5)	Bitwise OR of Source Extractor flags from z-band measurements in photometry table (z_flags)	[ucd=meta.code]
+#Column	Niflagsz	(I5)	Number of flagged pixels from bad or saturated or crosstalk-affected pixels masks from z-band measurements in photometry table (z_nimaflags)	[ucd=meta.code]
+#Column	Ngoodz	(I4)	Number of z-band observations used (z_ngood)	[ucd=meta.number]
+#Column	Nnclipz	(I3)	Number of z-band observations with magnitudes clipped from the final PSF magnitude estimate (z_nclip)	[ucd=meta.number]
+#Column	ClassStar	(F6.3)	Maximum stellarity index from photometry table (between 0=no star and 1=star) (class_star)	[ucd=src.class.starGalaxy;stat.max]
+#Column	chi2PSF	(D12.5)	? Maximum chi-squared from photometry table (chi2_psf)	[ucd=stat.fit.chi2;stat.max]
+#Column	RadrPetro	(F5.2)	? Mean r-band Petrosian radius (radius_petro)	[ucd=phys.angSize;stat.mean]
+#Column	FWHM	(D12.5)	Mean FWHM of detections (mean_fwhm)	[ucd=phys.angSize;stat.mean]
+#Column	uPSF	(F7.4)	? Weighted mean u-band PSF magnitude (u_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_uPSF	(F7.4)	? Error in weighted mean u-band PSF magnitude (e_u_psf)	[ucd=stat.error;phot.mag]
+#Column	uPetro	(F7.4)	? Weighted mean u-band Petrosian magnitude (u_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_uPetro	(F9.4)	? Error in weighted mean u-band Petrosian magnitude (e_u_petro)	[ucd=stat.error;phot.mag]
+#Column	uapc05	(F7.4)	? Weighted mean u-band aperture-corrected magnitude from flux in 5 arcsec diameter (u_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_uapc05	(F7.4)	? Error in weighted mean u-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_u_apc05)	[ucd=stat.error;phot.mag]
+#Column	ummvar	(F7.4)	? Magnitude range between minimum and maximum unclipped u-band PSF magnitudes (u_mmvar)	[ucd=phot.mag;stat]
+#Column	vPSF	(F7.4)	? Weighted mean v-band PSF magnitude (v_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_vPSF	(F7.4)	? Error in weighted mean v-band PSF magnitude (e_v_psf)	[ucd=stat.error;phot.mag]
+#Column	vPetro	(F7.4)	? Weighted mean v-band Petrosian magnitude (v_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_vPetro	(F11.4)	? Error in weighted mean v-band Petrosian magnitude (e_v_petro)	[ucd=stat.error;phot.mag]
+#Column	vapc05	(F7.4)	? Weighted mean v-band aperture-corrected magnitude from flux in 5 arcsec diameter (v_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_vapc05	(F7.4)	? Error in weighted mean v-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_v_apc05)	[ucd=stat.error;phot.mag]
+#Column	vmmvar	(F7.4)	? Magnitude range between minimum and maximum unclipped v-band PSF magnitudes (v_mmvar)	[ucd=phot.mag;stat]
+#Column	gPSF	(F7.4)	? Weighted mean g-band PSF magnitude (g_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_gPSF	(F7.4)	? Error in weighted mean g-band PSF magnitude (e_g_psf)	[ucd=stat.error;phot.mag]
+#Column	gPetro	(F7.4)	? Weighted mean g-band Petrosian magnitude (g_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_gPetro	(F10.4)	? Error in weighted mean g-band Petrosian magnitude (e_g_petro)	[ucd=stat.error;phot.mag]
+#Column	gapc05	(F7.4)	? Weighted mean g-band aperture-corrected magnitude from flux in 5 arcsec diameter (g_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_gapc05	(F7.4)	? Error in weighted mean g-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_g_apc05)	[ucd=stat.error;phot.mag]
+#Column	gmmvar	(F7.4)	? Magnitude range between minimum and maximum unclipped g-band PSF magnitudes (g_mmvar)	[ucd=phot.mag;stat]
+#Column	rPSF	(F7.4)	? Weighted mean r-band PSF magnitude (r_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_rPSF	(F7.4)	? Error in weighted mean r-band PSF magnitude (e_r_psf)	[ucd=stat.error;phot.mag]
+#Column	rPetro	(F7.4)	? Weighted mean r-band Petrosian magnitude (r_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_rPetro	(F10.4)	? Error in weighted mean r-band Petrosian magnitude (e_r_petro)	[ucd=stat.error;phot.mag]
+#Column	rapc05	(F7.4)	? Weighted mean r-band aperture-corrected magnitude from flux in 5 arcsec diameter (r_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_rapc05	(F7.4)	? Error in weighted mean r-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_r_apc05)	[ucd=stat.error;phot.mag]
+#Column	rmmvar	(F7.4)	? Magnitude range between minimum and maximum unclipped -band PSF magnitudes (r_mmvar)	[ucd=phot.mag;stat]
+#Column	iPSF	(F7.4)	? Weighted mean i-band PSF magnitude (i_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_iPSF	(F7.4)	? Error in weighted mean i-band PSF magnitude (e_i_psf)	[ucd=stat.error;phot.mag]
+#Column	iPetro	(F7.4)	? Weighted mean i-band Petrosian magnitude (i_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_iPetro	(F11.4)	? Error in weighted mean i-band Petrosian magnitude (e_i_petro)	[ucd=stat.error;phot.mag]
+#Column	iapc05	(F7.4)	? Weighted mean i-band aperture-corrected magnitude from flux in 5 arcsec diameter (i_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_iapc05	(F7.4)	? Error in weighted mean i-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_i_apc05)	[ucd=stat.error;phot.mag]
+#Column	immvar	(F7.4)	? Magnitude range between minimum and maximum unclipped i-band PSF magnitudes (i_mmvar)	[ucd=phot.mag;stat]
+#Column	zPSF	(F7.4)	? Weighted mean z-band PSF magnitude (z_psf)	[ucd=phot.mag;stat.mean]
+#Column	e_zPSF	(F7.4)	? Error in weighted mean z-band PSF magnitude (e_z_psf)	[ucd=stat.error;phot.mag]
+#Column	zPetro	(F7.4)	? Weighted mean z-band Petrosian magnitude (z_petro)	[ucd=phot.mag;stat.mean]
+#Column	e_zPetro	(F11.4)	? Error in weighted mean z-band Petrosian magnitude (e_z_petro)	[ucd=stat.error;phot.mag]
+#Column	zapc05	(F7.4)	? Weighted mean z-band aperture-corrected magnitude from flux in 5 arcsec diameter (z_apc05)	[ucd=phot.mag;stat.mean]
+#Column	e_zapc05	(F7.4)	? Error in weighted mean z-band aperture-corrected magnitude from flux in 5 arcsec diameter (e_z_apc05)	[ucd=stat.error;phot.mag]
+#Column	zmmvar	(F7.4)	? Magnitude range between minimum and maximum unclipped z-band PSF magnitudes (z_mmvar)	[ucd=phot.mag;stat]
+#Column	selfId1	(I10)	Unique identifier (object_id) of closest SMSS DR4 source (self_id1)	[ucd=meta.id.cross]
+#Column	selfId2	(I10)	Unique identifier (object_id) of second-closest SMSS DR4 source (self_id2)	[ucd=meta.id.cross]
+#Column	selfId3	(I10)	Unique identifier (object_id) of third-closest SMSS DR4 source (self_id3)	[ucd=meta.id.cross]
+#Column	selfDist1	(F5.2)	Distance on sky to closest SMSS DR4 source (self_dist1)	[ucd=pos.angDistance]
+#Column	selfDist2	(F5.2)	Distance on sky to second-closest SMSS DR4 source (self_dist2)	[ucd=pos.angDistance]
+#Column	selfDist4	(F5.2)	Distance on sky to third-closest SMSS DR4 source (self_dist3)	[ucd=pos.angDistance]
+#Column	Nself-15	(I3)	Number of SMSS DR4 sources within 15 arcsec (cnt_self_15)	[ucd=meta.number]
+#Column	Refcat2Id	(I9)	Unique identifier (objid) of closest ATLAS Refcat2 source (only useful for this copy of Refcat2) (refcat2_id)	[ucd=meta.id.cross]
+#Column	Gaia3Id1	(I19)	Unique identifier (source_id) of closest Gaia DR3 source (gaia_dr3_id1)	[ucd=meta.id.cross]
+#Column	Gaia3Id2	(I19)	Unique identifier (source_id) of second-closest Gaia DR3 source (gaia_dr3_id2)	[ucd=meta.id.cross]
+#Column	ALLWISECntr	(I19)	Unique identifier (cntr) of closest AllWISE source (allwise_cntr)	[ucd=meta.id.cross]
+#Column	PS1dr1Id	(I18)	Unique identifier (objid) of closest Pan-STARRS1 DR1 source (ps1_dr1_id)	[ucd=meta.id.cross]
+#Column	GALEXId	(I19)	Unique identifier (objid) of closest GALEX GUVcat AIS source (Bianchi et al. 2017) (galex_guv_id)	[ucd=meta.id.cross]
+#Column	VHS6Id	(I12)	Unique identifier (objid) of closest VHS DR6 source (vhs_dr6_id)	[ucd=meta.id.cross]
+#Column	LS9Id	(I18)	Unique identifier (unique_id) of closest Legacy Survey DR9 source (ls_dr9_id)	[ucd=meta.id.cross]
+#Column	DES2Id	(I10)	Unique identifier (coadd_object_id) of closest DES DR2 source (des_dr2_id)	[ucd=meta.id.cross]
+#Column	2MASSKey	(I10)	Unique identifier (pts_key) of closest 2MASS PSC source (twomass_key)	[ucd=meta.id.cross]
+#Column	Refcat2Dist	(F5.2)	? Distance on sky to closest ATLAS Refcat2 source (refcat2_dist)	[ucd=pos.angDistance]
+#Column	Gaia3Dist1	(F5.2)	? Distance on sky to closest Gaia DR3 source (gaia_dr3_dist1)	[ucd=pos.angDistance]
+#Column	Gaia3Dist2	(F5.2)	? Distance on sky to second-closest Gaia DR3 source (gaia_dr3_dist2)	[ucd=pos.angDistance]
+#Column	CATWISEDist	(F5.2)	? Distance on sky to closest CatWISE2020 source (catwise_dist)	[ucd=pos.distance]
+#Column	PS1dr1Dist	(F5.2)	? Distance on sky to closest Pan-STARRS1 DR1 source (ps1_dr1_dist)	[ucd=pos.angDistance]
+#Column	GALEXDist	(F5.2)	? Distance on sky to closest GALEX GUVcat AIS source (galex_guv_dist)	[ucd=pos.angDistance]
+#Column	VHS6Dist	(F5.2)	? Distance on sky to closest VHS DR6 source (vhs_dr6_dist)	[ucd=pos.angDistance]
+#Column	LS9Dist	(F5.2)	? Distance on sky to closest Legacy Survey DR9 source (ls_dr9_dist)	[ucd=pos.angDistance]
+#Column	DES2Dist	(F5.2)	? Distance on sky to closest DES DR2 source (des_dr2_dist)	[ucd=pos.angDistance]
+#Column	ALLWISEDist	(F5.2)	? Distance on sky to closest AllWISE source (allwise_dist)	[ucd=pos.angDistance]
+#Column	2MASSDist	(F5.2)	? Distance on sky to closest 2MASS PSC source (twomass_dist)	[ucd=pos.angDistance]
+#Column	NSC2Dist	(F5.2)	? Distance on sky to closest NSC DR2 source (nsc_dr2_dist)	[ucd=pos.angDistance]
+#Column	SPLUS3Dist	(F5.2)	? Distance on sky to closest S-PLUS DR3 source (splus_dr3_dist)	[ucd=pos.angDistance]
+#Column	E(B-V)sfd	(F8.4)	E(B-V) from Schlegel+1998 extinction maps at the ICRS coordinates (ebmv_sfd)	[ucd=phot.color.excess;phys.absorption]
+#Column	E(B-V)gnilc	(F8.4)	E(B-V) from Planck satellite GNILC reddening maps at the ICRS coordinates (ebmv_gnilc)	[ucd=phot.color.excess;phys.absorption]
+#Column	e_E(B-V)gnilc	(F7.4)	Error in the E(B-V) from GNILC (ebmv_g_err)	[ucd=stat.error;phot.color.excess;phys.absorption]
+#Column	flagsPSF	(I2)	Bitmask indicating whether photometry is likely biased by neighbours at >1%; bits 0-5 correspond to filters z-u (flags_psf)	[ucd=meta.code]
+#Column	NGaia3-15	(I3)	Number of Gaia DR3 sources within 15 arcsec (cnt_gaia_dr3_15)	[ucd=meta.number]
+#Column	ALLWISEId	(a18)	Unique identifier (id) of closest CatWISE2020 source (catwise_id)	[ucd=meta.id.cross]
+#Column	NSC2Id	(a14)	Unique identifier (id) of closest NSC DR2 source (nsc_dr2_id)	[ucd=meta.id.cross]
+#Column	SPLUS3Id	(a24)	Unique identifier of closest S-PLUS DR3 source (splus_dr3_id)	[ucd=meta.id.cross]
+#Column	u-v	(F8.4)	? u-v colour (u_psf-v_psf) (u_v)	[ucd=phot.color]
+#Column	v-g	(F8.4)	? v-g colour (v_psf-g_psf) (v_g)	[ucd=phot.color]
+#Column	g-r	(F8.4)	? g-r colour (g_psf-r_psf) (g_r)	[ucd=phot.color]
+#Column	r-i	(F8.4)	? r-i colour (r_psf-i_psf) (r_i)	[ucd=phot.color]
+#Column	i-z	(F8.4)	? i-z colour (i_psf-z_psf) (i_z)	[ucd=phot.color]
+_r	SMSS	RAICRS	DEICRS	ObjectId	e_RAICRS	e_DEICRS	EpMean	e_EpMean	GLON	GLAT	Niflags	flags	Ngood	Ngoodmin	flagsu	Niflagsu	Ngoodu	Nnclipu	flagsv	Niflagsv	Ngoodv	Nnclipv	flagsg	Niflagsg	Ngoodg	Nnclipg	flagsr	Niflagsr	Ngoodr	Nnclipr	flagsi	Niflagsi	Ngoodi	Nnclipi	flagsz	Niflagsz	Ngoodz	Nnclipz	ClassStar	chi2PSF	RadrPetro	FWHM	uPSF	e_uPSF	uPetro	e_uPetro	uapc05	e_uapc05	ummvar	vPSF	e_vPSF	vPetro	e_vPetro	vapc05	e_vapc05	vmmvar	gPSF	e_gPSF	gPetro	e_gPetro	gapc05	e_gapc05	gmmvar	rPSF	e_rPSF	rPetro	e_rPetro	rapc05	e_rapc05	rmmvar	iPSF	e_iPSF	iPetro	e_iPetro	iapc05	e_iapc05	immvar	zPSF	e_zPSF	zPetro	e_zPetro	zapc05	e_zapc05	zmmvar	selfId1	selfId2	selfId3	selfDist1	selfDist2	selfDist4	Nself-15	Refcat2Id	Gaia3Id1	Gaia3Id2	ALLWISECntr	PS1dr1Id	GALEXId	VHS6Id	LS9Id	DES2Id	2MASSKey	Refcat2Dist	Gaia3Dist1	Gaia3Dist2	CATWISEDist	PS1dr1Dist	GALEXDist	VHS6Dist	LS9Dist	DES2Dist	ALLWISEDist	2MASSDist	NSC2Dist	SPLUS3Dist	E(B-V)sfd	E(B-V)gnilc	e_E(B-V)gnilc	flagsPSF	NGaia3-15	ALLWISEId	NSC2Id	SPLUS3Id	u-v	v-g	g-r	r-i	i-z
+arcsec	 	deg	deg	 	mas	mas	d	d	deg	deg	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	pix	pix	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	 	arcsec	arcsec	arcsec	 	 	 	 	 	 	 	 	 	 	 	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	arcsec	mag	mag	mag	 	 	 	 	 	mag	mag	mag	mag	mag
+------	------------------	----------	----------	----------	----	----	----------	---------	----------	----------	--------	-----	-----	----	-----	-----	----	---	-----	-----	----	---	-----	-----	----	---	-----	-----	----	---	-----	-----	----	---	-----	-----	----	---	------	------------	-----	------------	-------	-------	-------	---------	-------	-------	-------	-------	-------	-------	-----------	-------	-------	-------	-------	-------	-------	----------	-------	-------	-------	-------	-------	-------	----------	-------	-------	-------	-------	-------	-------	-----------	-------	-------	-------	-------	-------	-------	-----------	-------	-------	-------	----------	----------	----------	-----	-----	-----	---	---------	-------------------	-------------------	-------------------	------------------	-------------------	------------	------------------	----------	----------	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	-----	--------	--------	-------	--	---	------------------	--------------	------------------------	--------	--------	--------	--------	--------
+ 0.087	122144.74-522034.9	185.436404	-52.343031	 322538107	  36	  39	58211.1301	 234.7160	298.331000	 10.263300	      17	    0	   36	   4	    0	    5	   9	  0	    0	    1	   8	  0	    0	    0	   4	  0	    0	    3	   4	  0	    0	    4	   4	  0	    0	    4	   7	  0	 0.998	 2.73314e+00	 4.12	 5.40800e+00	15.6032	 0.0120	15.5958	   0.0135	15.6036	 0.0137	 0.1080	15.1442	 0.0107	15.1555	     0.0116	15.1443	 0.0122	 0.0271	12.6006	 0.0104	12.6026	    0.0102	12.5999	 0.0124	 0.0249	11.8890	 0.0109	11.8947	    0.0107	11.8874	 0.0126	 0.0222	11.4158	 0.0116	11.4318	     0.0109	11.4187	 0.0133	 0.0230	11.1864	 0.0093	11.1933	     0.0091	11.1864	 0.0107	 0.0200	          	          	          	15.00	15.00	15.00	  1	 36956078	6077537779376095104	6077537779369176960	1849053101351058419	                  	                   	473352821691	                  	          	 504947854	 0.07	 0.07	 3.11	 0.04	     	     	 0.10	     	     	 0.03	 0.14	 7.29	     	  0.1972	  0.2167	 0.0075	 0	  4	1849m531_b0-000276	175806_39057  	                        	  0.4590	  2.5436	  0.7116	  0.4732	  0.2294
+

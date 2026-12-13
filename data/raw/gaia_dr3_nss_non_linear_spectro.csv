@@ -1,0 +1,2 @@
+solution_id,source_id,nss_solution_type,mean_velocity,mean_velocity_error,first_deriv_velocity,first_deriv_velocity_error,second_deriv_velocity,second_deriv_velocity_error,rv_n_obs_primary,rv_n_good_obs_primary,bit_index,corr_vec,obj_func,goodness_of_fit,flags
+4338096422163308546,6077537779376095104,SecondDegreeTrendSB1,-74.96912059920248,1.0174533,-0.021027291701064092,0.003842851,1.4243331137487431E-5,3.2851192E-5,49,49,15,"(-0.05642772, 0.1841564, -0.35714707)",50.82093,0.55551904,0

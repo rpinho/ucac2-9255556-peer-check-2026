@@ -1,0 +1,162 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:54:59 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:54:59	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=IV%2F39%2Ftic82&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_4039
+#Name: IV/39
+#Title: TESS Input Catalog version 8.2 (TIC v8.2) (Paegert+, 2021)
+#INFO	ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/iv/39	    IVOID of underlying data collection
+#INFO	creator=Paegert M.	    First author or institution
+#INFO	cites=bibcode:2021arXiv210804778P	    Article or Data origin sources
+#INFO	journal=arXi	    Journal name
+#INFO	original_date=2021	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IV/39	    Dataset landing page
+#INFO	publication_date=2024-02-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	J2000_2000.000:	eq_FK5 J2000
+#Table	IV_39_tic82:
+#Name: IV/39/tic82
+#Title: Transiting Exoplanet Survey Satellite (TESS) Input Catalog - v8.2 (TIC-8.2), outpout (on a total of 1,727,987,580 sources)
+#Column	_r	(F6.3)	Distance from center (185.43644180000-52.34302370000)[FK5/J2000], at Epoch=J2000.0	[ucd=pos.angDistance]
+#Column	TIC	(I11)	[1/10005000540] TESS Input Catalog identifier ( ID ) (1)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F15.11)	Right Ascension (J2000) (ra) (2)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Declination (J2000) (dec) (2)	[ucd=pos.eq.dec;meta.main]
+#Column	HIP	(I6)	[1/120404]? Hipparcos identifier	[ucd=meta.id]
+#Column	TYC	(a12)	Tycho2 identifier	[ucd=meta.id]
+#Column	UCAC4	(a10)	UCAC4 identifier (UCAC)	[ucd=meta.id]
+#Column	2MASS	(a17)	2MASS identifier (HHMMSSss+DDMMSSs, J2000) (TWOMASS)	[ucd=meta.id]
+#Column	objID	(I19)	? SDSS DR9 object identifier "objID"	[ucd=meta.id]
+#Column	WISEA	(a19)	ALLWISE identifier (JHHMMSS.ss+DDMMSS.s) (ALLWISE)	[ucd=meta.id]
+#Column	GAIA	(I19)	? GAIA DR2 identifier	[ucd=meta.id]
+#Column	APASS	(I8)	[1/61176401]? APASS DR9 identifier (3)	[ucd=meta.id]
+#Column	KIC	(I8)	[1/13161029]? KIC identifier	[ucd=meta.id]
+#Column	S/G	(a8)	Object Type (stellarity: "STAR" or "EXTENDED") (objType)	[ucd=src.class.starGalaxy]
+#Column	Ref	(a11)	The source of the object in the TIC (typeSrc)	[ucd=meta.bib]
+#Column	r_Pos	(a11)	Source of the position (POSflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	pmRA	(F9.3)	[-4411/6766]? Proper motion in Right Ascension	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F7.3)	[0/200]? Uncertainty in pmRA	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	[-5818/10363]? Proper motion in Declination (pmDEC)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	[0.01/99]? Uncertainty in pmDE (e_pmDEC)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	r_pm	(a6)	Source of the proper motion (PMflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	Plx	(F10.4)	[-1857/1852]? Parallax (plx) (5)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	[0.009/94]? Error in the parallax (e_plx)	[ucd=stat.error;pos.parallax]
+#Column	r_Plx	(a5)	Source of the parallax (PARflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	GLON	(F15.11)	Galactic Longitude (gallong)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F15.11)	Galactic Latitude (gallat)	[ucd=pos.galactic.lat]
+#Column	ELON	(F15.11)	Ecliptic longitude (eclong)	[ucd=pos.ecliptic.lon]
+#Column	ELAT	(F15.11)	Ecliptic Latitude (eclat)	[ucd=pos.ecliptic.lat]
+#Column	Bmag	(F6.3)	[-6.7/50]? Johnson B magnitude (6)	[ucd=phot.mag;em.opt.B]
+#Column	e_Bmag	(F6.3)	[-10/26.1]? Uncertainty in Bmag (26)	[ucd=stat.error;phot.mag]
+#Column	Vmag	(F6.3)	[-0.11/23.1]? Johnson V magnitude (7)	[ucd=phot.mag;em.opt.V]
+#Column	e_Vmag	(F6.3)	[-0.7/7]? Uncertainty in Vmag (26)	[ucd=stat.error;phot.mag]
+#Column	umag	(F6.3)	[5.3/30]? SDSS u-band (AB) magnitude	[ucd=phot.mag;em.opt.U]
+#Column	e_umag	(F9.3)	[0/50260]? Uncertainty in umag	[ucd=stat.error;phot.mag]
+#Column	gmag	(F6.3)	[5.4/30]? SDSS g-band (AB) magnitude	[ucd=phot.mag;em.opt.B]
+#Column	e_gmag	(F9.3)	[0/27628]? Uncertainty in gmag	[ucd=stat.error;phot.mag]
+#Column	rmag	(F6.3)	[4/30]? SDSS r-band (AB) magnitude	[ucd=phot.mag;em.opt.R]
+#Column	e_rmag	(F9.3)	[0/91514]? Uncertainty in rmag	[ucd=stat.error;phot.mag]
+#Column	imag	(F6.3)	[3.9/30]? SDSS i-band (AB) magnitude	[ucd=phot.mag;em.opt.I]
+#Column	e_imag	(F9.3)	[0/63182]? Uncertainty in imag	[ucd=stat.error;phot.mag]
+#Column	zmag	(F6.3)	[4.3/30]? SDSS z-band (AB) magnitude	[ucd=phot.mag;em.opt.I]
+#Column	e_zmag	(F9.3)	[0/63182]? Uncertainty in zmag	[ucd=stat.error;phot.mag]
+#Column	Jmag	(F6.3)	[-3/26]? 2MASS Johnson J-band magnitude	[ucd=phot.mag;em.IR.J]
+#Column	e_Jmag	(F6.3)	[0/10]? Uncertainty in Jmag	[ucd=stat.error;phot.mag]
+#Column	Hmag	(F6.3)	[-4.1/24.3]? 2MASS Johnson H-band magnitude	[ucd=phot.mag;em.IR.H]
+#Column	e_Hmag	(F6.3)	[0/10]? Uncertainty in Hmag	[ucd=stat.error;phot.mag]
+#Column	Kmag	(F6.3)	[-4.4/25]? 2MASS Johnson Ks-band magnitude	[ucd=phot.mag;em.IR.K]
+#Column	e_Kmag	(F6.3)	[0/10]? Uncertainty in Kmag	[ucd=stat.error;phot.mag]
+#Column	q_2MASS	(a19)	Quality Flags for 2MASS (TWOMflag) (8)	[ucd=meta.code.qual]
+#Column	W1mag	(F6.3)	[-2.4/19.4]? AllWise W1 (3.4um) magnitude	[ucd=phot.mag;em.IR.3-4um]
+#Column	e_W1mag	(F6.3)	[0.001/0.6]? Uncertainty in W1mag	[ucd=stat.error;phot.mag]
+#Column	W2mag	(F6.3)	[-2.9/23.4]? AllWise W2 (4.6um) magnitude	[ucd=phot.mag;em.IR.4-8um]
+#Column	e_W2mag	(F6.3)	[0.001/0.6]? Uncertainty in W2mag	[ucd=stat.error;phot.mag]
+#Column	W3mag	(F6.3)	[-8.7/22.8]? AllWise W3 (12.0um) magnitude	[ucd=phot.flux.density;em.IR.8-15um]
+#Column	e_W3mag	(F6.3)	[0.001/0.6]? Uncertainty in W3mag	[ucd=stat.error;phot.mag]
+#Column	W4mag	(F6.3)	[-8.3/22.6]? AllWise W4 (22.Oum) magnitude	[ucd=phot.mag]
+#Column	e_W4mag	(F6.3)	[0.001/0.6]? Uncertainty in W4mag	[ucd=stat.error;phot.mag]
+#Column	Gmag	(F9.6)	[1.7/23.5]? GAIA DR2 G magnitude (GAIAmag)	[ucd=phot.mag;em.opt]
+#Column	e_Gmag	(F9.6)	[0/2.4]? Uncertainty in Gmag (e_GAIAmag)	[ucd=stat.error;phot.mag]
+#Column	Tmag	(F6.3)	[-1.8/27.4] TESS magnitude (9)	[ucd=phot.mag;em.opt]
+#Column	e_Tmag	(F6.3)	[0.006/50]? Uncertainty in Tmag	[ucd=stat.error;phot.mag;em.opt]
+#Column	f_Tmag	(a5)	TESS magnitude flag (TESSflag) (10)	[ucd=meta.code]
+#Column	Flag	(a5)	Stellar properties flag (SPFlag) (4)	[ucd=meta.code]
+#Column	Teff	(F7.1)	[2717/79742]? Effective temperature (11)	[ucd=phys.temperature.effective]
+#Column	s_Teff	(F7.1)	[0/27791]? Uncertainty in Teff ( e_Teff ) (12)	[ucd=stat.error;phys.temperature.effective]
+#Column	logg	(F7.4)	[3/6.6]? Log of the surface gravity (13)	[ucd=phys.gravity]
+#Column	s_logg	(F7.4)	[0.0004/4.9]? Uncertainty in logg ( e_logg ) (12)	[ucd=stat.error]
+#Column	[M/H]	(F7.4)	[-4.7/1.4]? Metallicity (MH) (14)	[ucd=phys.abund.Z]
+#Column	e_[M/H]	(F7.4)	[0.001/0.5]? Uncertainty in [M/H] (e_MH) (15)	[ucd=stat.error;phys.abund]
+#Column	Rad	(F8.3)	[0.05/2753]? Radius (rad) (16)	[ucd=phys.size.radius]
+#Column	s_Rad	(F6.3)	[0.001/13]? Uncertainty in Rad ( e_rad ) (12)	[ucd=stat.error]
+#Column	Mass	(F6.3)	[0.08/3.3]? Mass (17)	[ucd=phys.mass]
+#Column	s_Mass	(F6.3)	[0.01/1.7]? Uncertainty in Mass ( e_mass ) (12)	[ucd=stat.error;phys.mass]
+#Column	rho	(F9.4)	[0.008/2538]? Stellar density in solar units (Mass/Rad^3)	[ucd=phys.density]
+#Column	s_rho	(F9.4)	[0.001/2538]? Uncertainty in rho ( e_rho ) (12)	[ucd=stat.error]
+#Column	LClass	(a8)	Luminosity Class (lumclass) (18)	[ucd=src.class.luminosity]
+#Column	Lum	(F10.5)	[0/5917]? Stellar luminosity; Rad^2^*(Teff/5772)^4^	[ucd=phys.luminosity]
+#Column	s_Lum	(F10.5)	[0/5764]? Uncertainty in Lum ( e_lum ) (12)	[ucd=stat.error]
+#Column	Dist	(F12.4)	[1/1567769]? Distance from Bailer-Jones+ (2018, I/347) (d)	[ucd=pos.distance;pos.heliocentric]
+#Column	s_Dist	(F12.4)	[0.0003/1565730]? Uncertainty in Dist (e_d) (12)	[ucd=stat.error]
+#Column	E(B-V)	(F7.4)	[0/47.4]? Applied color excess (ebv) (19)	[ucd=phot.color.excess]
+#Column	s_E(B-V)	(F7.4)	[0/20]? Uncertainty in E(B-V) (e_ebv) (12)	[ucd=stat.error]
+#Column	Ncont	(I5)	[6/15080]? Number of contaminants found within 10" of the star, used in the calculation of the contamination ratio (numcont)	[ucd=meta.number]
+#Column	Rcont	(F10.4)	[0/40556]? Contamination ratio (contratio) (20)	[ucd=stat.fit.omc]
+#Column	Disp	(a9)	Disposition type (disposition) (21)	[ucd=meta.code]
+#Column	m_TIC	(I11)	[42/10005000536]? TIC ID of the 'other' object in DUPLICATE, or SPLIT set of stars (duplicate_id)	[ucd=meta.code.multip]
+#Column	Prior	(F9.6)	[0/0.13]? Priority (1= highest priority) (priority) (22)	[ucd=meta.code]
+#Column	e_E(B-V)	(F7.4)	[-0.03/22]? Negative error for E (B-V) (eneg_EBV)	[ucd=stat.error;phot.color.excess;stat.min]
+#Column	E_E(B-V)	(F7.4)	[-0.04/35]? Positive error for E (B-V) (epos_EBV)	[ucd=stat.error;phot.color.excess;stat.max]
+#Column	f_E(B-V)	(a9)	Source of E (B-V) (EBVflag) (23)	[ucd=meta.code]
+#Column	e_Mass	(F6.3)	[0/2]? Negative error for Mass (eneg_Mass)	[ucd=stat.error;phys.mass;stat.min]
+#Column	E_Mass	(F6.3)	[0.03/2]? Positive error for Mass (epos_Mass)	[ucd=stat.error;phys.mass;stat.max]
+#Column	e_Rad	(F6.3)	[0.008/3.1]? Negative error for Radius (eneg_Rad)	[ucd=stat.error;phys.size.radius;stat.min]
+#Column	E_Rad	(F6.3)	[0.01/24]? Positive error for Radius (epos_Rad)	[ucd=stat.error;phys.size.radius;stat.max]
+#Column	e_rho	(F8.4)	[0/227]? Negative error for Density (eneg_rho)	[ucd=stat.error;src.density;stat.min]
+#Column	E_rho	(F8.4)	[0.001/227]? Positive error for Density (epos_rho)	[ucd=stat.error;src.density;stat.max]
+#Column	e_logg	(F7.4)	[0.02/1.7]? Negative error for Surface Gravity (eneg_logg)	[ucd=stat.error;phys.gravity;stat.min]
+#Column	E_logg	(F7.4)	[0.01/0.7]? Positive error for Surface Gravity (epos_logg)	[ucd=stat.error;phys.gravity;stat.max]
+#Column	e_Lum	(F10.5)	[0/1424]? Negative error for Luminosity (eneg_lum)	[ucd=stat.error;phys.luminosity;stat.min]
+#Column	E_Lum	(F10.5)	[0.001/2352]? Positive error for Luminosity (epos_lum)	[ucd=stat.error;phys.luminosity;stat.max]
+#Column	e_Dist	(F10.4)	[0.0003/19098]? Negative Error for Distance (eneg_dist) (24)	[ucd=stat.error;pos.distance;stat.min]
+#Column	E_Dist	(F14.4)	[0.0003/155560992]? Positive Error for Distance (epos_dist) (24)	[ucd=stat.error;pos.distance;stat.max]
+#Column	r_Dist	(a6)	Source of distance (distflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	e_Teff	(F6.1)	[7/6390]? Negative error for effective temperature (eneg_Teff)	[ucd=stat.error;phys.temperature.effective;stat.min]
+#Column	E_Teff	(F6.1)	[10/4809]? Positive error for effective temperature (epos_Teff)	[ucd=stat.error;phys.temperature.effective;stat.max]
+#Column	r_Teff	(a6)	Source of effective Temperature (Tefflag) (4)	[ucd=meta.ref;pos.frame]
+#Column	BPmag	(F9.6)	[2.5/25.4]? Gaia Bp magnitude (gaiabp)	[ucd=phot.mag;stat.mean;em.opt.B]
+#Column	e_BPmag	(F9.6)	[0/9]? Error in Bpmag (e_gaiabp)	[ucd=stat.error;phot.mag;stat.mean]
+#Column	RPmag	(F9.6)	[0.001/28.8]? Gaia Rp magnitude (gaiarp)	[ucd=phot.mag;stat.mean;em.opt.R]
+#Column	e_RPmag	(F9.6)	[0/50]? Error in Rpmag (e_gaiarp)	[ucd=stat.error;phot.mag;stat.mean]
+#Column	q_Gaia	(I2)	[-1/1]? Quality of Gaia information (gaiaqflag) (25)	[ucd=meta.code.qual]
+#Column	r_Vmag	(a11)	Source of V magnitude (VmagFlag) (4)	[ucd=meta.ref;pos.frame]
+#Column	r_Bmag	(a8)	Source of B magnitude (BmagFlag) (4)	[ucd=meta.ref;pos.frame]
+#Column	Clist	(a15)	Identifies if star is in a specially curated list (splits)	[ucd=meta.code]
+#Column	e_RAJ2000	(F13.6)	[4.6e-5/281160]? Error in RAdeg (e_RA)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F13.6)	[4e-5/241060]? Error in DEdeg (e_Dec)	[ucd=stat.error;pos.eq.dec]
+#Column	RAOdeg	(F15.11)	? RA from original catalog (RA_orig)	[ucd=pos.eq.ra]
+#Column	DEOdeg	(F15.11)	? Dec from original catalog (Dec_orig)	[ucd=pos.eq.dec]
+#Column	e_RAOdeg	(F13.6)	[4.6e-5/281160]? RA error as given in original catalog (e_RA_orig)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEOdeg	(F13.6)	[4e-5/241060]? DEC error as given in original catalog (e_Dec_orig)	[ucd=stat.error;pos.eq.dec]
+#Column	RadFl	(I2)	[-1/1]? 1=dwarf by radius, 0=giant by radius (raddflag)	[ucd=meta.code]
+#Column	WDFl	(I2)	[-1/1]? 1=star in Gaia's photometric White Dwarf region (wdflag)	[ucd=meta.code]
+#Column	ID	(I10)	[1/1727987580] Object identifier ( objID )	[ucd=meta.id]
+#Column	Sloan	(a5)	Display the SDSS data for this object	[ucd=meta.ref.url]
+_r	TIC	RAJ2000	DEJ2000	HIP	TYC	UCAC4	2MASS	objID	WISEA	GAIA	APASS	KIC	S/G	Ref	r_Pos	pmRA	e_pmRA	pmDE	e_pmDE	r_pm	Plx	e_Plx	r_Plx	GLON	GLAT	ELON	ELAT	Bmag	e_Bmag	Vmag	e_Vmag	umag	e_umag	gmag	e_gmag	rmag	e_rmag	imag	e_imag	zmag	e_zmag	Jmag	e_Jmag	Hmag	e_Hmag	Kmag	e_Kmag	q_2MASS	W1mag	e_W1mag	W2mag	e_W2mag	W3mag	e_W3mag	W4mag	e_W4mag	Gmag	e_Gmag	Tmag	e_Tmag	f_Tmag	Flag	Teff	s_Teff	logg	s_logg	[M/H]	e_[M/H]	Rad	s_Rad	Mass	s_Mass	rho	s_rho	LClass	Lum	s_Lum	Dist	s_Dist	E(B-V)	s_E(B-V)	Ncont	Rcont	Disp	m_TIC	Prior	e_E(B-V)	E_E(B-V)	f_E(B-V)	e_Mass	E_Mass	e_Rad	E_Rad	e_rho	E_rho	e_logg	E_logg	e_Lum	E_Lum	e_Dist	E_Dist	r_Dist	e_Teff	E_Teff	r_Teff	BPmag	e_BPmag	RPmag	e_RPmag	q_Gaia	r_Vmag	r_Bmag	Clist	e_RAJ2000	e_DEJ2000	RAOdeg	DEOdeg	e_RAOdeg	e_DEOdeg	RadFl	WDFl	ID	Sloan
+arcsec	 	deg	deg	 	 	 	 	 	 	 	 	 	 	 	 	mas/yr	mas/yr	mas/yr	mas/yr	 	mas	mas	 	deg	deg	deg	deg	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	mag	 	 	K	K	[cm/s2]	[cm/s2]	[Sun]	[Sun]	Rsun	Rsun	Msun	Msun	Sun	Sun	 	Lsun	Lsun	pc	pc	mag	mag	 	 	 	 	 	mag	mag	 	Msun	Msun	Rsun	Rsun	Sun	Sun	[cm/s2]	[cm/s2]	Lsun	Lsun	pc	pc	 	K	K	 	mag	mag	mag	mag	 	 	 	 	mas	mas	deg	deg	mas	mas	 	 	 	
+------	-----------	---------------	---------------	------	------------	----------	-----------------	-------------------	-------------------	-------------------	--------	--------	--------	-----------	-----------	---------	-------	---------	------	------	----------	-------	-----	---------------	---------------	---------------	---------------	------	------	------	------	------	---------	------	---------	------	---------	------	---------	------	---------	------	------	------	------	------	------	-------------------	------	------	------	------	------	------	------	------	---------	---------	------	------	-----	-----	-------	-------	-------	-------	-------	-------	--------	------	------	------	---------	---------	--------	----------	----------	------------	------------	-------	-------	-----	----------	---------	-----------	---------	-------	-------	---------	------	------	------	------	--------	--------	-------	-------	----------	----------	----------	--------------	------	------	------	------	---------	---------	---------	---------	--	-----------	--------	---------------	-------------	-------------	---------------	---------------	-------------	-------------	--	--	----------	-----
+ 0.035	   15530449	185.43642934372	-52.34301767889	      	            	189-070699	12214474-5220348 	                   	J122144.73-522034.8	6077537779376095104	26579349	        	STAR    	tmgaia2    	tmgaia2    	   -7.814	  0.047	   -2.577	 0.040	gaia2 	    0.6195	 0.0440	gaia2	298.33113831761	 10.26328709092	211.17846404522	-44.69485546145	13.600	 0.010	12.198	 0.046	      	         	      	         	      	         	      	         	      	         	10.004	 0.023	 9.398	 0.024	 9.244	 0.023	AAA-222-111-000-0-0	 9.133	 0.023	 9.260	 0.020	 9.084	 0.024	 8.717	 0.242	11.884000	 0.000268	11.130	 0.006	rered	gaia2	 4628.0	  122.0	       	       	       	       	  11.748	      	      	      	         	         	GIANT   	          	          	   1547.2900	    108.1200	 0.1572	 0.0030	     	          	         	           	         	 0.0030	 0.0029	schlegel 	      	      	      	      	        	        	       	       	          	          	  100.7500	      115.4900	bj2018	      	      	dered 	12.590500	 0.001152	11.090000	 0.000655	 1	ucac4      	apassdr9	               	     0.804572	     0.613982	185.43637427299	-52.34302877561	     0.024012	     0.023100	 0	 0	 795892617	Sloan
+10.845	  992390410	185.43941111103	-52.34542885554	      	            	          	                 	                   	                   	6077537775071475072	        	        	STAR    	gaia2      	gaia2      	   -7.183	  0.844	   -1.137	 0.582	gaia2 	   -0.2444	 0.7113	gaia2	298.33326313641	 10.26110523964	211.18248167920	-44.69584314518	      	      	20.137	 0.052	      	         	      	         	      	         	      	         	      	         	      	      	      	      	      	      	                   	      	      	      	      	      	      	      	      	19.900000	 0.004863	19.334	 0.012	gbprp	gaia2	       	       	       	       	       	       	        	      	      	      	         	         	        	          	          	   2934.2700	   1824.9900	 0.1737	 0.0093	     	          	         	           	         	 0.0161	 0.0025	schlegel 	      	      	      	      	        	        	       	       	          	          	 1368.5700	     2281.4100	bj2018	      	      	      	20.127600	 0.052450	19.022200	 0.031371	 0	gaia2      	        	               	    14.575013	     9.023704	185.43936048586	-52.34543374946	     0.371389	     0.354118	 1	 0	 797270554	Sloan
+

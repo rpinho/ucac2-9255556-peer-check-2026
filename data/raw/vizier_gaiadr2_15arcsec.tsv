@@ -1,0 +1,141 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-13T22:54:47 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-13T22:54:47	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F345%2Fgaia2&-c=185.43644180+-52.34302370&-c.rs=15&-out.all=1&-out.max=20	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=185.436442-52.343024,rs=15.	
+#Constraint -out.max=20
+
+#RESOURCE=yCat_1345
+#Name: I/345
+#Title: Gaia DR2 (Gaia Collaboration, 2018)
+#INFO	ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/i/345	    IVOID of underlying data collection
+#INFO	creator=Gaia collaboration	    First author or institution
+#INFO	cites=bibcode:2018A&A...616A...1G	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2018	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/345	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.1345	    Dataset identifier that can be used for citation
+#INFO	publication_date=2023-12-19	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H_2015.500:	ICRS
+#Table	I_345_gaia2:
+#Name: I/345/gaia2
+#Title: GaiaSource DR2 data
+#Column	_r	(F6.3)	Distance from center (185.43644180000-52.34302370000)[ICRS], at Epoch=J2015.5	[ucd=pos.angDistance]
+#Column	DR2Name	(a28)	Unique source designation (unique across all Data Releases) (Gaia DR2 NNNNNNNNNNNNNNNNNNN) (designation) (1)	[ucd=meta.id]
+#Column	RA_ICRS	(F15.11)	Barycentric right ascension (ICRS) at Ep=2015.5 (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RA_ICRS	(F7.4)	Standard error of right ascension (e_RA*cosDE) (ra_error)	[ucd=stat.error;pos.eq.ra]
+#Column	DE_ICRS	(F15.11)	Barycentric declination (ICRS) at Ep=2015.5 (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DE_ICRS	(F7.4)	Standard error of declination (dec_error)	[ucd=stat.error;pos.eq.dec]
+#Column	SolID	(I19)	Solution Identifier (solution_id) (G1)	[ucd=meta.id;meta.version]
+#Column	Source	(I19)	Unique source identifier (unique within a particular Data Release) (source_id) (G2)	[ucd=meta.id;meta.main]
+#Column	RandomI	(I10)	Random index used to select subsets (random_index) (2)	[ucd=meta.code]
+#Column	Epoch	(F6.1)	[2015.5] Reference epoch (ref_epoch)	[ucd=meta.ref;time.epoch]
+#Column	Plx	(F10.4)	? Absolute stellar parallax (parallax)	[ucd=pos.parallax]
+#Column	e_Plx	(F7.4)	? Standard error of parallax (parallax_error)	[ucd=stat.error;pos.parallax]
+#Column	RPlx	(F10.4)	? Parallax divided by its error (parallax_over_error)	[ucd=arith.ratio]
+#Column	pmRA	(F9.3)	? Proper motion in right ascension direction (pmRA*cosDE) (pmra) (3)	[ucd=pos.pm;pos.eq.ra]
+#Column	e_pmRA	(F6.3)	? Standard error of proper motion in right ascension direction (pmra_error)	[ucd=stat.error;pos.pm;pos.eq.ra]
+#Column	pmDE	(F9.3)	? Proper motion in declination direction (pmdec) (4)	[ucd=pos.pm;pos.eq.dec]
+#Column	e_pmDE	(F6.3)	? Standard error of proper motion in declination direction (pmdec_error)	[ucd=stat.error;pos.pm;pos.eq.dec]
+#Column	RADEcor	(F7.4)	Correlation between right ascension and declination (ra_dec_corr)	[ucd=stat.correlation;pos.eq.ra;pos.eq.dec]
+#Column	RAPlxcor	(F7.4)	? Correlation between right ascension and parallax (ra_parallax_corr)	[ucd=stat.correlation;pos.eq.ra;pos.parallax]
+#Column	RApmRAcor	(F7.4)	? Correlation between right ascension and proper motion in right ascension (ra_pmra_corr)	[ucd=stat.correlation;pos.eq.ra;pos.pm]
+#Column	RApmDEcor	(F7.4)	? Correlation between right ascension and proper motion in declination (ra_pmdec_corr)	[ucd=stat.correlation;pos.eq.ra;pos.pm]
+#Column	DEPlxcor	(F7.4)	? Correlation between declination and parallax (dec_parallax_corr)	[ucd=stat.correlation;pos.eq.dec;pos.parallax]
+#Column	DEpmRAcor	(F7.4)	? Correlation between declination and proper motion in right ascension (dec_pmra_corr)	[ucd=stat.correlation;pos.eq.dec;pos.pm]
+#Column	DEpmDEcor	(F7.4)	? Correlation between declination and proper motion in declination (dec_pmdec_corr)	[ucd=stat.correlation;pos.eq.dec;pos.pm]
+#Column	PlxpmRAcor	(F7.4)	? Correlation between parallax and proper motion in right ascension (parallax_pmra_corr)	[ucd=stat.correlation;pos.parallax;pos.pm]
+#Column	PlxpmDEcor	(F7.4)	? Correlation between parallax and proper motion in declination (parallax_pmdec_corr)	[ucd=stat.correlation;pos.parallax;pos.pm]
+#Column	pmRApmDEcor	(F7.4)	? Correlation between proper motion in right ascension and proper motion in declination (pmra_pmdec_corr)	[ucd=stat.correlation;pos.pm;pos.eq.ra]
+#Column	NAL	(I4)	Total number of observations AL (astrometric_n_obs_al) (6)	[ucd=meta.number]
+#Column	NAC	(I4)	Total number of observations AC (astrometric_n_obs_ac) (7)	[ucd=meta.number]
+#Column	NgAL	(I4)	Number of good observations AL (astrometric_n_good_obs_al) (8)	[ucd=meta.number]
+#Column	NbAL	(I3)	Number of bad observations AL (astrometric_n_bad_obs_al) (9)	[ucd=meta.number]
+#Column	gofAL	(F9.4)	Goodness of fit statistic of model wrt along-scan observations (astrometric_gof_al) (10)	[ucd=stat.fit.goodness]
+#Column	chi2AL	(F11.2)	AL chi-square value (astrometric_chi2_al) (11)	[ucd=stat.fit.chi2]
+#Column	epsi	(F6.3)	Excess noise of the source (astrometric_excess_noise) (12)	[ucd=stat.value]
+#Column	sepsi	(E9.2)	Significance of excess noise (astrometric_excess_noise_sig) (13)	[ucd=stat.value]
+#Column	Solved	(I2)	Which parameters have been solved for? (astrometric_params_solved) (14)	[ucd=meta.number]
+#Column	APF	(I1)	Primary or secondary (astrometric_primary_flag) (15)	[ucd=meta.code]
+#Column	WAL	(F8.4)	Mean astrometric weight of the source (astrometric_weight_al) (16)	[ucd=stat.weight;stat.mean]
+#Column	pscol	(F7.4)	? Astrometrically determined pseudocolour of the source (astrometric_pseudo_colour) (17)	[ucd=em.wavenumber]
+#Column	e_pscol	(F7.4)	? Standard error of the pseudocolour of the source (astrometric_pseudo_colour_error)	[ucd=em.wavenumber;stat.error]
+#Column	fvarpi	(F6.3)	Mean Parallax factor AL (mean_varpi_factor_al)	[ucd=arith.factor;pos.parallax]
+#Column	MatchObsA	(I3)	Matched FOV transits used in the AGIS solution (astrometric_matched_observations) (18)	[ucd=meta.number]
+#Column	Nper	(I2)	Number of visibility periods used in Astrometric solution (visibility_periods_used)	[ucd=meta.number]
+#Column	amax	(D12.5)	The longest semi-major axis of the 5-d error ellipsoid (astrometric_sigma5d_max) (19)	[ucd=pos.errorEllipse;stat.max]
+#Column	type	(I1)	[0/3] The type of the source mainly used for frame rotation (frame_rotator_object_type) (20)	[ucd=meta.code]
+#Column	MatchObs	(I3)	The total number of FOV transits matched to this source (matched_observations)	[ucd=meta.number]
+#Column	Dup	(I1)	[0/1] Source with duplicate sources (duplicated_source) (21)	[ucd=meta.code.status]
+#Column	o_Gmag	(I4)	Number of observations contributing to G photometry (phot_g_n_obs) (22)	[ucd=meta.number]
+#Column	FG	(E11.4)	G-band mean flux (phot_g_mean_flux)	[ucd=phot.flux;stat.mean;em.opt]
+#Column	e_FG	(E11.4)	Error on G-band mean flux (phot_g_mean_flux_error)	[ucd=stat.error;phot.flux;stat.mean]
+#Column	RFG	(F9.3)	G-band mean flux divided by its error (phot_g_mean_flux_over_error)	[ucd=arith.ratio]
+#Column	Gmag	(F7.4)	G-band mean magnitude (Vega) (phot_g_mean_mag) (23)	[ucd=phot.mag;stat.mean;em.opt]
+#Column	e_Gmag	(F6.4)	Standard error of G-band mean magnitude (Vega) (added by CDS) (phot_g_mean_mag_error) (37)	[ucd=stat.error;phot.mag;stat.mean]
+#Column	o_BPmag	(I3)	Number of observations contributing to BP photometry (phot_bp_n_obs) (24)	[ucd=meta.number]
+#Column	FBP	(E11.4)	? Mean flux in the integrated BP band (phot_bp_mean_flux)	[ucd=phot.flux;stat.mean;em.opt.B]
+#Column	e_FBP	(E11.4)	? Error on the integrated BP mean flux (phot_bp_mean_flux_error) (25)	[ucd=stat.error;phot.flux;stat.mean]
+#Column	RFBP	(F9.3)	? Integrated BP mean flux divided by its error (phot_bp_mean_flux_over_error)	[ucd=arith.ratio]
+#Column	BPmag	(F7.4)	? Integrated BP mean magnitude (Vega) (phot_bp_mean_mag) (26)	[ucd=phot.mag;stat.mean;em.opt.B]
+#Column	e_BPmag	(F6.4)	? Standard error of BP mean magnitude (Vega) (added by CDS) (phot_bp_mean_mag_error) (37)	[ucd=stat.error;phot.mag;stat.mean]
+#Column	o_RPmag	(I3)	? Number of observations contributing to RP photometry (phot_rp_n_obs) (27)	[ucd=meta.number]
+#Column	FRP	(E11.4)	? Mean flux in the integrated RP band (phot_rp_mean_flux)	[ucd=phot.flux.density;em.opt.R]
+#Column	e_FRP	(E11.4)	? Error on the integrated RP mean flux (phot_rp_mean_flux_error) (28)	[ucd=stat.error;phot.flux;stat.mean]
+#Column	RFRP	(F9.3)	? Integrated RP mean flux divided by its error (phot_rp_mean_flux_over_error)	[ucd=arith.ratio]
+#Column	RPmag	(F7.4)	? Integrated RP mean magnitude (Vega) (phot_rp_mean_mag) (29)	[ucd=phot.mag;stat.mean;em.opt.R]
+#Column	e_RPmag	(F6.4)	? Standard error of RP mean magnitude (Vega) (added by CDS) (phot_rp_mean_mag_error) (37)	[ucd=stat.error;phot.mag;stat.mean]
+#Column	E(BR/RP)	(F6.3)	? BP/RP excess factor (phot_bp_rp_excess_factor)	[ucd=stat.value]
+#Column	Mode	(I1)	Photometry processing mode (phot_proc_mode)	[ucd=meta.code]
+#Column	BP-RP	(F7.4)	? BP-RP colour (photBpMeanMag-photRMeanMag) (bp_rp)	[ucd=phot.color;em.opt.B;em.opt.R]
+#Column	BP-G	(F7.4)	? BP-G colour (photBpMeanMag-photGMeanMag) (bp_g)	[ucd=phot.color;em.opt.B;em.opt]
+#Column	G-RP	(F7.4)	? G-RP colour (photGMeanMag-photRpMeanMag) (g_rp)	[ucd=phot.color;em.opt.R;em.opt]
+#Column	RV	(F7.2)	? Spectroscopic radial velocity in the solar barycentric reference frame (radial_velocity)	[ucd=spect.dopplerVeloc.opt;pos.barycenter]
+#Column	e_RV	(F5.2)	? Radial velocity error (radial_velocity_error) (30)	[ucd=stat.error;spect.dopplerVeloc.opt;pos.barycenter]
+#Column	o_RV	(I3)	Number of transits used to compute radial velocity (rv_nb_transits)	[ucd=meta.number]
+#Column	Tefftemp	(F6.1)	? Teff of the template used to compute radial velocity (rv_template_teff) (36)	[ucd=phys.temperature.effective;stat.fit.param]
+#Column	loggtemp	(F4.1)	? logg of the template used to compute radial velocity (rv_template_logg) (36)	[ucd=phys.gravity;stat.fit.param]
+#Column	[Fe/H]temp	(F4.1)	? Fe/H of the template used to compute radial velocity (rv_template_fe_h) (36)	[ucd=phys.abund.Fe;stat.fit.param]
+#Column	Var	(a13)	Photometric variability flag (phot_variable_flag) (31)	[ucd=meta.code;src.var]
+#Column	GLON	(F15.11)	Galactic longitude (l) (32)	[ucd=pos.galactic.lon]
+#Column	GLAT	(F15.11)	Galactic latitude (b) (32)	[ucd=pos.galactic.lat]
+#Column	ELON	(F15.11)	Ecliptic longitude (ecl_lon) (33)	[ucd=pos.ecliptic.lon]
+#Column	ELAT	(F15.11)	Ecliptic latitude (ecl_lat) (33)	[ucd=pos.ecliptic.lat]
+#Column	fPriam	(I6)	? Flags for the Apsis-Priam results (priam_flags) (34)	[ucd=meta.code]
+#Column	Teff	(F7.2)	? Stellar effective temperature (estimate from Apsis-Priam) (teff_val)	[ucd=phys.temperature.effective]
+#Column	b_Teff	(F7.2)	? Uncertainty (lower) on Teff estimate from Apsis-Priam (16th percentile) (teff_percentile_lower)	[ucd=phys.temperature.effective;stat.min]
+#Column	B_Teff	(F7.2)	? Uncertainty (upper) on Teff estimate from Apsis-Priam (84th percentile) (teff_percentile_upper)	[ucd=phys.temperature.effective;stat.max]
+#Column	AG	(F7.4)	? Estimate of extinction in the G band from Apsis-Priam (a_g_val)	[ucd=phys.absorption.gal]
+#Column	b_AG	(F7.4)	? Uncertainty (lower) on AG estimate from Apsis-Priam (16th percentile) (a_g_percentile_lower)	[ucd=phys.absorption.gal;stat.min]
+#Column	B_AG	(F7.4)	? Uncertainty (upper) on AG estimate from Apsis-Priam (84th percentile) (a_g_percentile_upper)	[ucd=phys.absorption.gal;stat.max]
+#Column	E(BP-RP)	(F7.4)	? Estimate of redenning E(BP-RP) from Apsis-Priam (e_bp_min_rp_val)	[ucd=phot.color.excess]
+#Column	b_E(BP-RP)	(F7.4)	? Uncertainty (lower) on E(BP-RP) estimate from Apsis-Priam (16th percentile) (e_bp_min_rp_percentile_lower)	[ucd=phot.color.excess;stat.min]
+#Column	B_E(BP-RP)	(F7.4)	? Uncertainty (upper) on E(BP-RP) estimate from Apsis-Priam (84th percentile) (e_bp_min_rp_percentile_upper)	[ucd=phot.color.excess;stat.max]
+#Column	fFLAME	(I6)	? Flags for the Apsis-FLAME results (flame_flags) (35)	[ucd=meta.code]
+#Column	Rad	(F6.2)	? Estimate of radius from Apsis-FLAME (radius_val)	[ucd=phys.size.radius]
+#Column	b_Rad	(F6.2)	? Uncertainty (lower) on radius estimate from Apsis-FLAME (16th percentile) (radius_percentile_lower)	[ucd=phys.size.radius;stat.min]
+#Column	B_Rad	(F7.2)	? Uncertainty (upper) on radius estimate from Apsis-FLAME (84th percentile) (radius_percentile_upper)	[ucd=phys.size.radius;stat.max]
+#Column	Lum	(F9.3)	? Esimate of luminosity from Apsis-FLAME (lum_val)	[ucd=phys.luminosity]
+#Column	b_Lum	(F9.3)	? Uncertainty (lower) on luminosity estimate from Apsis-FLAME (16th percentile) (lum_percentile_lower)	[ucd=phys.luminosity;stat.min]
+#Column	B_Lum	(F9.3)	? Uncertainty (upper) on luminosity estimate from Apsis-FLAME (84th percentile) (lum_percentile_upper)	[ucd=phys.luminosity;stat.max]
+#Column	RAJ2000	(F15.11)	Barycentric right ascension (ICRS) at Ep=2000.0 (added by CDS) (ra_epoch2000)	[ucd=pos.eq.ra]
+#Column	e_RAJ2000	(F7.4)	Standard error of right ascension (e_RA*cosDE) (added by CDS) (ra_epoch2000_error)	[ucd=stat.error;pos.eq.ra]
+#Column	DEJ2000	(F15.11)	Barycentric declination (ICRS) at Ep=2000.0 (added by CDS) (dec_epoch2000)	[ucd=pos.eq.dec]
+#Column	e_DEJ2000	(F7.4)	Standard error of declination (added by CDS) (dec_epoch2000_error)	[ucd=stat.error;pos.eq.dec]
+_r	DR2Name	RA_ICRS	e_RA_ICRS	DE_ICRS	e_DE_ICRS	SolID	Source	RandomI	Epoch	Plx	e_Plx	RPlx	pmRA	e_pmRA	pmDE	e_pmDE	RADEcor	RAPlxcor	RApmRAcor	RApmDEcor	DEPlxcor	DEpmRAcor	DEpmDEcor	PlxpmRAcor	PlxpmDEcor	pmRApmDEcor	NAL	NAC	NgAL	NbAL	gofAL	chi2AL	epsi	sepsi	Solved	APF	WAL	pscol	e_pscol	fvarpi	MatchObsA	Nper	amax	type	MatchObs	Dup	o_Gmag	FG	e_FG	RFG	Gmag	e_Gmag	o_BPmag	FBP	e_FBP	RFBP	BPmag	e_BPmag	o_RPmag	FRP	e_FRP	RFRP	RPmag	e_RPmag	E(BR/RP)	Mode	BP-RP	BP-G	G-RP	RV	e_RV	o_RV	Tefftemp	loggtemp	[Fe/H]temp	Var	GLON	GLAT	ELON	ELAT	fPriam	Teff	b_Teff	B_Teff	AG	b_AG	B_AG	E(BP-RP)	b_E(BP-RP)	B_E(BP-RP)	fFLAME	Rad	b_Rad	B_Rad	Lum	b_Lum	B_Lum	RAJ2000	e_RAJ2000	DEJ2000	e_DEJ2000
+arcsec	 	deg	mas	deg	mas	 	 	 	yr	mas	mas	 	mas/yr	mas/yr	mas/yr	mas/yr	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	 	mas	 	 	 	mas-2	um-1	um-1	 	 	 	mas	 	 	 	 	e-/s	e-/s	 	mag	mag	 	e-/s	e-/s	 	mag	mag	 	e-/s	e-/s	 	mag	mag	 	 	mag	mag	mag	km/s	km/s	 	K	[cm/s2]	 	 	deg	deg	deg	deg	 	K	K	K	mag	mag	mag	mag	mag	mag	 	solRad	solRad	solRad	solLum	solLum	solLum	deg	mas	deg	mas
+------	----------------------------	---------------	-------	---------------	-------	-------------------	-------------------	----------	------	----------	-------	----------	---------	------	---------	------	-------	-------	-------	-------	-------	-------	-------	-------	-------	-------	----	----	----	---	---------	-----------	------	---------	--	-	--------	-------	-------	------	---	--	------------	-	---	-	----	-----------	-----------	---------	-------	------	---	-----------	-----------	---------	-------	------	---	-----------	-----------	---------	-------	------	------	-	-------	-------	-------	-------	-----	---	------	----	----	-------------	---------------	---------------	---------------	---------------	------	-------	-------	-------	-------	-------	-------	-------	-------	-------	------	------	------	-------	---------	---------	---------	---------------	-------	---------------	-------
+10.793	Gaia DR2 6077537775071475072	185.43936048586	 0.3714	-52.34543374946	 0.3541	1635721458409799680	6077537775071475072	1613860791	2015.5	   -0.2444	 0.7113	   -0.3436	   -7.183	 0.844	   -1.137	 0.582	 0.4844	-0.2608	-0.3069	-0.3031	 0.0735	-0.1201	-0.4044	 0.5520	 0.3631	 0.5672	 433	   0	 428	  5	   0.0239	     423.03	 0.000	 0.00e+00	31	0	  0.0571	 1.4269	 0.0714	-0.011	 49	14	 8.86387e-01	0	 54	0	 472	 2.0671e+02	 9.2584e-01	  223.263	19.9000	0.0049	 52	 1.2289e+02	 5.9320e+00	   20.717	20.1276	0.0524	 52	 1.9765e+02	 5.7094e+00	   34.619	19.0222	0.0314	 1.551	0	 1.1054	 0.2276	 0.8778	       	     	  0	      	    	    	NOT_AVAILABLE	298.33322591439	+10.26109902380	211.18246102534	-44.69586446345	      	       	       	       	       	       	       	       	       	       	      	      	      	       	         	         	         	185.43941111100	13.0816	-52.34542885550	 9.0237
+ 0.150	Gaia DR2 6077537779376095104	185.43637427299	 0.0240	-52.34302877561	 0.0231	1635721458409799680	6077537779376095104	 549575474	2015.5	    0.6195	 0.0440	   14.0954	   -7.814	 0.047	   -2.577	 0.040	 0.6174	-0.4823	-0.3682	-0.3665	-0.2730	-0.2955	-0.3650	 0.3701	 0.3861	 0.5568	 500	 500	 474	 26	  13.3243	    1005.77	 0.000	 0.00e+00	31	0	369.0566	 1.4743	 0.0036	-0.042	 57	15	 3.75332e-02	0	 62	0	 489	 3.3247e+05	 8.2038e+01	 4052.631	11.8840	0.0003	 55	 1.2716e+05	 1.3493e+02	  942.366	12.5905	0.0012	 54	 2.9428e+05	 1.7752e+02	 1657.739	11.0900	0.0007	 1.268	1	 1.5005	 0.7066	 0.7939	 -69.53	 0.77	 29	4500.0	 2.0	 0.0	NOT_AVAILABLE	298.33109908941	+10.26327439570	211.17844507747	-44.69488344463	100002	4575.00	4373.88	4715.00	 0.4573	 0.2613	 0.6971	 0.2270	 0.1423	 0.3538	200111	 10.40	  9.79	  11.38	   42.671	   38.364	   46.978	185.43642934400	 0.7222	-52.34301767890	 0.6140
+
