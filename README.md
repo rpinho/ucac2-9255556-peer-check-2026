@@ -1,5 +1,8 @@
 # Independent Blind Peer Verification of `UCAC2 9255556`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25168950.svg)](https://doi.org/10.5281/zenodo.25168950)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 A friendly, respectful, pre-registered independent peer check of Varun Mathur's (`@varun_mathur`, Dec 13, 2026) discovery claim of a quiet `~2.2–2.4 M☉` mass-gap compact object on a `~34-year` orbit around **`UCAC2 9255556`** (`Gaia DR3 6077537779376095104` / `TIC 15530449`).
 
 ![Independent Peer Audit of UCAC2 9255556](fig1_ucac2_9255556_audit.png)
@@ -51,3 +54,23 @@ PYTHONPATH=src python src/unblind_audit.py --raw-dir data/raw --swarm-json resul
 - **Credit:** Original target identification and mass-gap compact-object hypothesis by Varun Mathur (`@varun_mathur`).
 - **AI-Assistance Disclosure:** Directed and reviewed by Ricardo Pinho; pipeline implementation, statistical modeling, and independent blind clean-room refereeing were performed with AI assistance. All measurements are reproduced directly from public ESA Gaia DR2/DR3, VizieR (UCAC2/UCAC4/2MASS/APASS/AllWISE/TIC), and X-ray archives and locked by 10 automated `pytest` regression tests. Not externally peer-reviewed.
 - **License:** [CC BY 4.0](LICENSE)
+
+## Citation
+
+If you use this code, protocol, or independent peer check, please cite the Zenodo archive (see [`CITATION.cff`](CITATION.cff)):
+
+```bibtex
+@software{pinho_2026_ucac2_9255556,
+  author       = {Pinho, Ricardo},
+  title        = {{Independent Blind Peer Verification of UCAC2 9255556 (Gaia DR3 6077537779376095104 / TIC 15530449)}},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {1.0.0},
+  doi          = {10.5281/zenodo.25168950},
+  url          = {https://doi.org/10.5281/zenodo.25168950}
+}
+```
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25168950](https://doi.org/10.5281/zenodo.25168950)
+- **Concept DOI (all versions):** [10.5281/zenodo.25168949](https://doi.org/10.5281/zenodo.25168949)
